@@ -69,7 +69,26 @@
       "Price Elasticity & Sourcing Matrices",
       "MAZ Pricing Strategy"
     ],
-    "impactMetric": "$12M Profit Impact across MAZ Markets"
+    "impactMetric": "$12M Profit Impact across MAZ Markets",
+    "highlightGroups": [
+      {
+        "heading": "Pricing Strategy & Commercial Planning",
+        "items": [
+          "Shapes pricing strategy: recommended 2023 price adjustments across MAZ markets that delivered a $12 million profit impact.",
+          "Grounds monthly, quarterly and long-range commercial plans in data and pricing, pack and mix scenario analysis.",
+          "Evaluates price-pack architecture, rate and mix changes through scenario simulation to optimise pricing strategy."
+        ]
+      },
+      {
+        "heading": "RGM Tools & Delivery at Scale",
+        "items": [
+          "Built an advanced RGM simulator to optimise short- and long-term pricing strategies for revenue and profit growth.",
+          "Rolled the tool out across MAZ countries; it was later scaled into a cloud-based revenue management product.",
+          "Drives tool adoption through market-team training, ongoing enhancements and close engagement with local teams.",
+          "Leads RGM analytics with Data Scientists, producing price elasticities and sourcing matrices for pricing decisions."
+        ]
+      }
+    ]
   },
   {
     "id": "pepsico",
@@ -77,7 +96,7 @@
     "role": "Senior Manager, Revenue Management & Sales Transformation",
     "period": "Apr’22 – Aug’22",
     "location": "India",
-    "summary": "Led revenue optimisation initiatives, including promotion optimisation and competitor benchmarking, to drive revenue growth and profitability.",
+    "summary": "",
     "keyHighlights": [
       "Led revenue optimisation initiatives, including promotion optimisation and competitor benchmarking, to drive revenue growth and profitability.",
       "Built Price Pack Architecture (PPA) and brand ladder models that streamlined decision-making and improved operational efficiency.",
@@ -91,7 +110,18 @@
       "Competitor Benchmarking",
       "Capability Training"
     ],
-    "impactMetric": "Price Pack Architecture Restructuring"
+    "impactMetric": "Price Pack Architecture Restructuring",
+    "highlightGroups": [
+      {
+        "heading": "",
+        "items": [
+          "Led revenue optimisation initiatives, including promotion optimisation and competitor benchmarking, to drive revenue growth and profitability.",
+          "Built Price Pack Architecture (PPA) and brand ladder models that streamlined decision-making and improved operational efficiency.",
+          "Refined brand positioning, pricing and product architecture through market research and analytics, aligning them with business objectives and market regulations.",
+          "Identified growth opportunities through statistical and trend analysis, and supported team capability through structured training programmes."
+        ]
+      }
+    ]
   },
   {
     "id": "nielseniq",
@@ -117,15 +147,45 @@
       "Promotion Effectiveness & ROI",
       "Team Leadership"
     ],
-    "impactMetric": "RGM Advisory for Global CPG Leaders"
+    "impactMetric": "RGM Advisory for Global CPG Leaders",
+    "highlightGroups": [
+      {
+        "heading": "Client Advisory on Pricing & Promotion",
+        "items": [
+          "Translated client business problems into analytical ones and solved them with machine learning, statistical models and descriptive analysis, using a “Discuss, Define, Deliver” approach.",
+          "Established an analytical approach to pricing decisions in most engagements and ran pricing simulations for target scenarios that improved revenue and profit."
+        ]
+      },
+      {
+        "heading": "Competitive Pricing Strategy & Simulation",
+        "items": [
+          "Shaped clients’ 1-year pricing strategies (1YP), using own- and cross-price elasticities (price sensitivity matrix) to set attack-and-defend pricing against competitor actions.",
+          "Advised on promotion effectiveness and ROI and the impact of price changes; ran simulation workshops that built client capability."
+        ]
+      },
+      {
+        "heading": "Senior Client Relationships & Growth",
+        "items": [
+          "Led strategic conversations with FMCG client leadership on profit, revenue and margin, recommending actions built on revenue management levers.",
+          "Kept open channels with top-level client stakeholders, building long-term partnerships and creating new business opportunities."
+        ]
+      },
+      {
+        "heading": "Team Leadership & Talent Development",
+        "items": [
+          "Managed team resourcing for timely delivery; assessed and developed talent, set PPR objectives and gave ongoing performance feedback.",
+          "Built a diverse team culture in which people were challenged, respected and rewarded."
+        ]
+      }
+    ]
   },
   {
     "id": "tcs",
-    "company": "Tata Consultancy Services (TCS)",
+    "company": "Tata Consultancy Services",
     "role": "Senior Business Analyst, Analytics & Insight",
     "period": "Feb’13 – Oct’19",
     "location": "India",
-    "summary": "Led an analytics team delivering RGM modelling, lifting productivity by 26% and quality by 5% through process improvement.",
+    "summary": "",
     "keyHighlights": [
       "Led an analytics team delivering RGM modelling, lifting productivity by 26% and quality by 5% through process improvement.",
       "Supported clients’ 1-year and 3-year revenue management initiatives.",
@@ -140,7 +200,19 @@
       "Promo ROI Modeling",
       "Team Leadership"
     ],
-    "impactMetric": "26% Productivity Increase"
+    "impactMetric": "26% Productivity Increase",
+    "highlightGroups": [
+      {
+        "heading": "",
+        "items": [
+          "Led an analytics team delivering RGM modelling, lifting productivity by 26% and quality by 5% through process improvement.",
+          "Supported clients’ 1-year and 3-year revenue management initiatives.",
+          "Built interactive dashboards and models that improved promotion effectiveness and promo ROI.",
+          "Led strategic client engagements with timely delivery and continuous improvement.",
+          "Recognised multiple times for exemplary performance and process innovation."
+        ]
+      }
+    ]
   },
   {
     "id": "other-exp",
@@ -159,6 +231,16 @@
       "Financial Modeling",
       "Market Analysis"
     ],
-    "impactMetric": "Financial Foundation"
+    "impactMetric": "Financial Foundation",
+    "highlightGroups": [
+      {
+        "heading": "",
+        "items": [
+          "Research Executive, KIFS Securities (Nov’10 – Jan’13).",
+          "Equity Research Intern, Jhaveri Securities (Aug’10 – Nov’10).",
+          "Client Relationship Executive, Sharekhan (Dec’07 – Mar’09)."
+        ]
+      }
+    ]
   }
 ]

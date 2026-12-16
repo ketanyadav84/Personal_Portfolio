@@ -93,9 +93,11 @@ export const ExperienceTimeline: React.FC = () => {
                     <div className="mt-4 space-y-4">
                       {item.highlightGroups.map((group, gIdx) => (
                         <div key={gIdx} className="space-y-2">
-                          <p className="text-xs font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                            {group.heading}
-                          </p>
+                          {group.heading && (
+                            <p className="text-xs font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                              {group.heading}
+                            </p>
+                          )}
                           {group.items.map((highlight, idx) => (
                             <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
                               <CheckCircle className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />

@@ -142,11 +142,13 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               doc.addPage();
               y = 40;
             }
-            doc.setFont('Helvetica', 'bold');
-            doc.setFontSize(8.5);
-            doc.setTextColor(30, 41, 59);
-            doc.text(group.heading, margin + 5, y);
-            y += 11;
+            if (group.heading) {
+              doc.setFont('Helvetica', 'bold');
+              doc.setFontSize(8.5);
+              doc.setTextColor(30, 41, 59);
+              doc.text(group.heading, margin + 5, y);
+              y += 11;
+            }
             group.items.forEach((hl) => {
               if (y > 770) {
                 doc.addPage();
@@ -322,7 +324,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                 {wh.highlightGroups && wh.highlightGroups.length > 0 ? (
                   wh.highlightGroups.map((group, gIdx) => (
                     <div key={gIdx} className="space-y-1">
-                      <p className="text-xs font-semibold text-slate-800 dark:text-slate-200">{group.heading}</p>
+                      {group.heading && <p className="text-xs font-semibold text-slate-800 dark:text-slate-200">{group.heading}</p>}
                       <ul className="list-disc pl-5 space-y-1 text-slate-700 dark:text-slate-300 text-xs">
                         {group.items.map((hl, idx) => (
                           <li key={idx}>{hl}</li>

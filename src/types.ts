@@ -25,7 +25,7 @@ export interface WorkExperience {
   summary?: string;
   keyHighlights: string[];
   /** Optional resume-style grouping of highlights under sub-headings. */
-  highlightGroups?: { heading: string; items: string[] }[];
+  highlightGroups?: { heading?: string; items: string[] }[];
   skills: string[];
   impactMetric?: string;
 }
