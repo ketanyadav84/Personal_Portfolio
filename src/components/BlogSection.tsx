@@ -291,6 +291,14 @@ export const BlogSection: React.FC<BlogSectionProps> = ({ activeSlug = null, onO
                           {children}
                         </h3>
                       ),
+                      img: ({ src, alt }) => (
+                        <img
+                          src={typeof src === 'string' ? src : undefined}
+                          alt={alt ?? ''}
+                          loading="lazy"
+                          className="w-full h-auto rounded-xl border border-slate-200 dark:border-slate-700 my-2"
+                        />
+                      ),
                       p: ({ children }) => (
                         <p className="text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base my-3">
                           {children}
