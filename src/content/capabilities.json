@@ -1,74 +1,74 @@
 [
   {
-    "id": "rgm-srm",
-    "title": "Revenue Growth Management",
-    "description": "End-to-end SRM/RGM/NRM strategies covering price pack architecture, promotion ROI, and category economics.",
+    "id": "advisory",
+    "title": "Analytics Insights & Senior Client Advisory",
+    "description": "Turning data into clear insights for senior RGM leaders, from global RGM directors to market revenue managers, and keeping outputs usable and aligned to execution.",
+    "iconName": "Briefcase",
+    "skills": [
+      "Senior Stakeholder Advisory",
+      "Turning Data into Insights",
+      "Client Relationship Building",
+      "Discuss, Define, Deliver"
+    ]
+  },
+  {
+    "id": "rgm-strategy",
+    "title": "RGM & Commercial Strategy (Short & Long Term)",
+    "description": "Grounding monthly, quarterly, 1-year and 3-year commercial plans in data and pricing, pack and mix scenario analysis.",
     "iconName": "TrendingUp",
     "skills": [
       "SRM / RGM / NRM",
+      "1YP / 3YP Planning",
       "Rate & Mix Analysis",
-      "Trade Spend Optimization",
-      "Promotional ROI"
+      "Scenario Simulation"
     ]
   },
   {
-    "id": "pricing-elasticity",
-    "title": "Pricing Strategy & Elasticities",
-    "description": "Own-price and cross-price elasticity modeling, competitive benchmarking, attack-and-defend pricing strategies.",
-    "iconName": "Calculator",
-    "skills": [
-      "Price Elasticity Matrix",
-      "Competitive Strategy",
-      "Sourcing Matrices",
-      "Price Elasticity Modeling"
-    ]
-  },
-  {
-    "id": "pack-architecture",
-    "title": "Price Pack Architecture (PPA)",
-    "description": "Developing robust brand ladders, channel-pack mix optimization, and margin enhancement models.",
+    "id": "pricing-ppa",
+    "title": "Pricing, Elasticity & Price-Pack Architecture",
+    "description": "Own- and cross-price elasticity modelling, attack-and-defend pricing, brand ladders and price-pack architecture.",
     "iconName": "PackageCheck",
     "skills": [
-      "Brand Laddering",
-      "Channel Pack Architecture",
-      "Mix Analytics",
-      "Product Architecture"
+      "Price Elasticity Matrices",
+      "Sourcing Matrices",
+      "Attack & Defend Pricing",
+      "Brand Laddering & PPA"
     ]
   },
   {
-    "id": "simulators-tools",
-    "title": "Scenario Simulators & Cloud Products",
-    "description": "Architecting interactive what-if simulation tools and converting Excel models into enterprise cloud platforms.",
-    "iconName": "Cpu",
+    "id": "promotion-roi",
+    "title": "Promotion Effectiveness & ROI",
+    "description": "Promotion optimisation, personalisation and experimentation to identify high-ROI promotions for large-scale execution.",
+    "iconName": "Calculator",
     "skills": [
-      "What-If Scenario Simulators",
-      "Cloud Product Scaling",
-      "Analytical Dashboard Dev",
-      "Power BI / Excel Modeling"
+      "Promotion Optimisation",
+      "Promo ROI",
+      "Promotion Personalisation",
+      "Promotional Experiments"
     ]
   },
   {
-    "id": "program-delivery",
-    "title": "Program Delivery & Governance",
-    "description": "Bridging business leaders with cross-functional Data Science, Engineering, and App Dev teams.",
+    "id": "programme-management",
+    "title": "Analytics Project & Programme Management",
+    "description": "End-to-end delivery: scope and business requirements, planning and resourcing, quality, SLAs and governance across Data Science, Engineering and App Dev teams.",
     "iconName": "Target",
     "skills": [
-      "Stakeholder Management",
-      "Agile Analytics Delivery",
-      "Governance Structures",
-      "Cross-Functional Leadership"
+      "Programme Delivery",
+      "Delivery Governance & SLAs",
+      "Cross-Functional Teams",
+      "RGM Tool Rollout & Adoption"
     ]
   },
   {
-    "id": "commercial-planning",
-    "title": "Commercial & Long-Range Planning",
-    "description": "Grounded 1-Year and 3-Year commercial planning in data, scenario analysis, and regional execution.",
-    "iconName": "Briefcase",
+    "id": "team-leadership",
+    "title": "Team Leadership & Capability Building",
+    "description": "Building and developing analytics teams, and building client and market-team capability through training and simulation workshops.",
+    "iconName": "Users",
     "skills": [
-      "Annual & 3YP Commercial Planning",
-      "FMCG Economics",
-      "Margin Optimization",
-      "Executive Decision Support"
+      "Team Resourcing",
+      "Talent Development",
+      "Market-Team Training",
+      "Simulation Workshops"
     ]
   }
 ]

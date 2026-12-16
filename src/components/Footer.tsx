@@ -36,7 +36,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenResumeModal, setActiveTab 
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
-              Commercial Analytics & Program Delivery Lead with 10+ years driving revenue growth management, pricing elasticities, and cloud analytical products.
+              Revenue Growth Management leader with 13+ years across global CPG, FMCG and QSR businesses, specialising in pricing, promotion and price-pack analytics.
             </p>
           </div>
 

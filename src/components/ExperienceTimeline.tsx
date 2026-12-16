@@ -5,7 +5,7 @@ import { Building2, Calendar, GraduationCap, Award, ChevronDown, ChevronUp, Chec
 export const ExperienceTimeline: React.FC = () => {
   const [filterTerm, setFilterTerm] = useState('');
   const [expandedId, setExpandedId] = useState<string | null>('ab-inbev'); // Expanded by default
-  const yearsMetric = PERSONAL_INFO.metrics?.find((m) => m.label.toLowerCase().includes('year'))?.value || '12+';
+  const yearsMetric = PERSONAL_INFO.metrics?.find((m) => m.label.toLowerCase().includes('year'))?.value || '13+';
 
   const filteredHistory = WORK_HISTORY.filter(
     (item) =>
@@ -88,6 +88,26 @@ export const ExperienceTimeline: React.FC = () => {
                     </p>
                   )}
 
+                  {/* Grouped Highlights (resume-style sub-headings) */}
+                  {item.highlightGroups && item.highlightGroups.length > 0 ? (
+                    <div className="mt-4 space-y-4">
+                      {item.highlightGroups.map((group, gIdx) => (
+                        <div key={gIdx} className="space-y-2">
+                          {group.heading && (
+                            <p className="text-xs font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                              {group.heading}
+                            </p>
+                          )}
+                          {group.items.map((highlight, idx) => (
+                            <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                              <CheckCircle className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                              <span>{highlight}</span>
+                            </div>
+                          ))}
+                        </div>
+                      ))}
+                    </div>
+                  ) : (<>
                   {/* Bullet Highlights */}
                   <div className="mt-4 space-y-2.5">
                     {item.keyHighlights.slice(0, isExpanded ? item.keyHighlights.length : 3).map((highlight, idx) => (
@@ -118,6 +138,7 @@ export const ExperienceTimeline: React.FC = () => {
                       )}
                     </button>
                   )}
+                  </>)}
 
                   {/* Skill Badges */}
                   <div className="mt-4 pt-3 border-t border-slate-200/60 dark:border-slate-700/60 flex flex-wrap gap-1.5">

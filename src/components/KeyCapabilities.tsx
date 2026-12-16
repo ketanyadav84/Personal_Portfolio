@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { KEY_CAPABILITIES } from '../data/resumeData';
-import { TrendingUp, Calculator, PackageCheck, Cpu, Target, Briefcase, Check } from 'lucide-react';
+import { TrendingUp, Calculator, PackageCheck, Cpu, Target, Briefcase, Users, Check } from 'lucide-react';
 
 export const KeyCapabilities: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
@@ -13,6 +13,7 @@ export const KeyCapabilities: React.FC = () => {
       case 'Cpu': return <Cpu className="w-6 h-6 text-amber-600 dark:text-amber-400" />;
       case 'Target': return <Target className="w-6 h-6 text-rose-600 dark:text-rose-400" />;
       case 'Briefcase': return <Briefcase className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />;
+      case 'Users': return <Users className="w-6 h-6 text-cyan-600 dark:text-cyan-400" />;
       default: return <TrendingUp className="w-6 h-6 text-blue-600" />;
     }
   };
@@ -28,7 +29,7 @@ export const KeyCapabilities: React.FC = () => {
             Key Commercial Capabilities
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed">
-            Bridging analytical rigor with practical commercial execution across Revenue Growth Management, Pricing, Trade Optimization, and Program Governance.
+            Bridging analytical rigor with practical commercial execution across Revenue Growth Management, Pricing, Promotion Effectiveness, and Programme Delivery.
           </p>
         </div>
 

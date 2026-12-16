@@ -128,6 +128,44 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
 
         y += 12;
 
+        if (item.highlightGroups && item.highlightGroups.length > 0) {
+          if (item.summary) {
+            doc.setFont('Helvetica', 'italic');
+            doc.setFontSize(8.5);
+            doc.setTextColor(71, 85, 105);
+            const sumLines = doc.splitTextToSize(item.summary, contentWidth - 10);
+            doc.text(sumLines, margin + 5, y);
+            y += sumLines.length * 11 + 2;
+          }
+          item.highlightGroups.forEach((group) => {
+            if (y > 770) {
+              doc.addPage();
+              y = 40;
+            }
+            if (group.heading) {
+              doc.setFont('Helvetica', 'bold');
+              doc.setFontSize(8.5);
+              doc.setTextColor(30, 41, 59);
+              doc.text(group.heading, margin + 5, y);
+              y += 11;
+            }
+            group.items.forEach((hl) => {
+              if (y > 770) {
+                doc.addPage();
+                y = 40;
+              }
+              doc.setFont('Helvetica', 'normal');
+              doc.setFontSize(8.5);
+              doc.setTextColor(51, 65, 85);
+              const hlLines = doc.splitTextToSize(`• ${hl}`, contentWidth - 10);
+              doc.text(hlLines, margin + 5, y);
+              y += hlLines.length * 11;
+            });
+          });
+          y += 6;
+          return;
+        }
+
         item.keyHighlights.slice(0, 3).forEach((hl) => {
           if (y > 770) {
             doc.addPage();
@@ -280,11 +318,27 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                   <span className="text-xs font-mono text-slate-500">{wh.period}</span>
                 </div>
 
-                <ul className="list-disc pl-5 space-y-1 text-slate-700 dark:text-slate-300 text-xs">
-                  {wh.keyHighlights.map((hl, idx) => (
-                    <li key={idx}>{hl}</li>
-                  ))}
-                </ul>
+                {wh.summary && wh.highlightGroups && (
+                  <p className="text-xs text-slate-600 dark:text-slate-400">{wh.summary}</p>
+                )}
+                {wh.highlightGroups && wh.highlightGroups.length > 0 ? (
+                  wh.highlightGroups.map((group, gIdx) => (
+                    <div key={gIdx} className="space-y-1">
+                      {group.heading && <p className="text-xs font-semibold text-slate-800 dark:text-slate-200">{group.heading}</p>}
+                      <ul className="list-disc pl-5 space-y-1 text-slate-700 dark:text-slate-300 text-xs">
+                        {group.items.map((hl, idx) => (
+                          <li key={idx}>{hl}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))
+                ) : (
+                  <ul className="list-disc pl-5 space-y-1 text-slate-700 dark:text-slate-300 text-xs">
+                    {wh.keyHighlights.map((hl, idx) => (
+                      <li key={idx}>{hl}</li>
+                    ))}
+                  </ul>
+                )}
               </div>
             ))}
           </div>

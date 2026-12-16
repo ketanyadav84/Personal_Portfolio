@@ -1,62 +1,62 @@
 {
   "badge": "Career Milestones & Journey",
   "title": "Professional Journey Overview",
-  "subtitle": "A 12+ year trajectory spanning commercial analytics, price pack architecture, revenue management products, and multi-disciplinary program delivery.",
+  "subtitle": "A 13+ year trajectory across global CPG, FMCG and QSR businesses: RGM programme delivery, pricing and promotion analytics, price-pack architecture and senior client advisory.",
   "viewMoreButtonText": "View In-Depth Experience",
   "milestones": [
     {
       "id": "tiger-analytics",
       "company": "Tiger Analytics",
       "role": "Program Lead",
-      "period": "Sep’24 - Present",
+      "period": "Sep’24 – Present",
       "isCurrent": true,
       "highlightBadge": "Present",
-      "summary": "Leading analytics programs focused on personalized promotions and commercial decision support, from problem framing through deployment."
+      "summary": "Leads RGM programme delivery for one of the world’s largest QSR brands (client confidential)."
     },
     {
       "id": "ab-inbev",
       "company": "AB-InBev",
-      "role": "Analytics Manager RGM Analytics",
+      "role": "Analytics Manager, RGM Analytics",
       "period": "Sep’22 – Aug’24",
       "isCurrent": false,
       "highlightBadge": "$12M Impact",
-      "summary": "Drove strategic pricing, pack, and mix analytics across global markets, generating massive bottom-line profit improvements."
+      "summary": "RGM analytics partner to Revenue Managers and Commercial Leaders across Middle Americas Zone (MAZ) markets."
     },
     {
       "id": "pepsico",
       "company": "PepsiCo",
-      "role": "Senior Manager - Revenue Management and Sales Transformation",
+      "role": "Senior Manager, Revenue Management & Sales Transformation",
       "period": "Apr’22 – Aug’22",
       "isCurrent": false,
       "highlightBadge": "PPA Modeling",
-      "summary": "Led strategic revenue optimization initiatives, promotional optimization, and competitor benchmarking."
+      "summary": "Led revenue optimisation initiatives, including promotion optimisation and competitor benchmarking, to drive revenue growth and profitability."
     },
     {
       "id": "nielseniq",
-      "company": "Nielsen IQ",
-      "role": "Analytics Manager - RGM Analytics",
+      "company": "NielsenIQ",
+      "role": "Analytics Manager, RGM Analytics",
       "period": "Nov’19 – Apr’22",
       "isCurrent": false,
-      "highlightBadge": "90+ NPS",
-      "summary": "Leveraged machine learning and statistical modeling for leading CPG global giants (P&G, Coca-Cola, Unilever, J&J, Heineken)."
+      "highlightBadge": "Global CPG Advisory",
+      "summary": "Client-facing RGM/NRM advisory for global CPG leaders including P&G, Coca-Cola, Unilever, J&J and Heineken."
     },
     {
       "id": "tcs",
-      "company": "Tata Consultancy Services (TCS)",
-      "role": "Senior Business Analyst - Analytics & Insight",
+      "company": "Tata Consultancy Services",
+      "role": "Senior Business Analyst, Analytics & Insight",
       "period": "Feb’13 – Oct’19",
       "isCurrent": false,
       "highlightBadge": "+26% Productivity",
-      "summary": "Managed analytics team focused on RGM modeling, delivering 26% productivity gain and multiple award-winning models."
+      "summary": "Led an analytics team delivering RGM modelling, lifting productivity by 26% and quality by 5% through process improvement."
     },
     {
       "id": "other-exp",
-      "company": "KIFS / Jhaveri / Sharekhan",
-      "role": "Research Executive / Equity Research / Client Relations",
+      "company": "KIFS Securities / Jhaveri Securities / Sharekhan",
+      "role": "Earlier career in financial markets",
       "period": "Dec’07 – Jan’13",
       "isCurrent": false,
       "highlightBadge": "Finance Roots",
-      "summary": "Prior foundation in equity research, financial analysis, and financial market modeling."
+      "summary": "Earlier career in financial markets (2007–2013): research, equity research and client relationships."
     }
   ]
 }

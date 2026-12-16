@@ -3,107 +3,195 @@
     "id": "tiger-analytics",
     "company": "Tiger Analytics",
     "role": "Program Lead",
-    "period": "Sep’24 - Present",
+    "period": "Sep’24 – Present",
     "location": "Bengaluru, India",
-    "summary": "Leading analytics programs focused on personalized promotions and commercial decision support, from problem framing through deployment.",
+    "summary": "Leads RGM programme delivery for one of the world’s largest QSR brands (client confidential).",
     "keyHighlights": [
-      "Lead analytics programs focused on personalized promotions and commercial decision support, from problem framing through deployment.",
-      "Own delivery planning, analytical quality, and stakeholder communication across multi-disciplinary teams.",
-      "Guide cross-functional teams (Data Science, Engineering, App Dev) to transform business needs into scalable analytics solutions.",
-      "Work closely with business stakeholders to translate commercial questions into structured analytical approaches for segmentation, price sensitivity, and promotion optimization.",
-      "Act as a bridge between analytics and business teams, ensuring outputs are usable, interpretable, and aligned to execution needs.",
-      "Established governance structures and reporting processes, ensuring transparency and effective stakeholder decision-making."
+      "Designs promotion personalisation at the most granular level for the client’s digital channel, turning commercial questions into segmentation, price-sensitivity and promotion-optimisation approaches.",
+      "Plans and runs promotional experiments that expand the promotion universe and identify high-ROI promotions for future large-scale execution.",
+      "Leads end-to-end market delivery: defines the scope of work and business requirements, and translates them for the development and data science teams.",
+      "Owns delivery planning and resourcing; oversees day-to-day delivery against quality and SLAs, with governance and reporting that support stakeholder decisions.",
+      "Advises the client’s Global RGM Senior Director and Director, and market RGM Senior Managers and Directors, keeping outputs usable, interpretable and aligned to execution.",
+      "Directs cross-functional Data Science, Engineering and App Development teams to turn business needs into scalable analytics solutions."
     ],
     "skills": [
-      "Program Delivery",
-      "Manage Cross Functional Team",
-      "Personalized Promotions",
-      "Analytics Governance",
-      "Commercial Decision Support"
+      "Promotion Personalisation",
+      "Promotional Experiments",
+      "Programme Delivery",
+      "Senior Stakeholder Advisory",
+      "Cross-Functional Leadership"
     ],
-    "impactMetric": "Multi-Discipline Analytics Deployment"
+    "impactMetric": "Global QSR RGM Programme Delivery",
+    "highlightGroups": [
+      {
+        "heading": "Pricing & Promotion Solutions",
+        "items": [
+          "Designs promotion personalisation at the most granular level for the client’s digital channel, turning commercial questions into segmentation, price-sensitivity and promotion-optimisation approaches.",
+          "Plans and runs promotional experiments that expand the promotion universe and identify high-ROI promotions for future large-scale execution."
+        ]
+      },
+      {
+        "heading": "Programme Delivery & Governance",
+        "items": [
+          "Leads end-to-end market delivery: defines the scope of work and business requirements, and translates them for the development and data science teams.",
+          "Owns delivery planning and resourcing; oversees day-to-day delivery against quality and SLAs, with governance and reporting that support stakeholder decisions."
+        ]
+      },
+      {
+        "heading": "Stakeholder Advisory & Adoption",
+        "items": [
+          "Advises the client’s Global RGM Senior Director and Director, and market RGM Senior Managers and Directors, keeping outputs usable, interpretable and aligned to execution.",
+          "Directs cross-functional Data Science, Engineering and App Development teams to turn business needs into scalable analytics solutions."
+        ]
+      }
+    ]
   },
   {
     "id": "ab-inbev",
     "company": "AB-InBev",
-    "role": "Analytics Manager RGM Analytics",
+    "role": "Analytics Manager, RGM Analytics",
     "period": "Sep’22 – Aug’24",
     "location": "Bengaluru, India",
-    "summary": "Drove strategic pricing, pack, and mix analytics across global markets, generating massive bottom-line profit improvements.",
+    "summary": "RGM analytics partner to Revenue Managers and Commercial Leaders across Middle Americas Zone (MAZ) markets.",
     "keyHighlights": [
-      "Recommended optimal pricing strategies in 2023, resulting in a $12 million profit impact from price adjustments across international markets.",
-      "Played a key role in monthly, quarterly, and long-range commercial planning, ensuring decisions were grounded in data and scenario analysis.",
-      "Collaborated with Data Scientists to oversee and execute RGM Analytics projects, successfully producing Price Elasticities and Sourcing Matrices.",
-      "Led the development and deployment of an advanced RGM simulator tool, enabling businesses to optimize short-term and long-term pricing strategies, significantly boosting revenue and profit.",
-      "Helped revenue managers simulate scenarios to evaluate Pack Price architecture, rate and mix changes to optimize pricing strategy.",
-      "Achieved successful Price simulation/optimization tool implementation across key regional markets, later scaled as a cloud-based revenue management product."
+      "Shapes pricing strategy: recommended 2023 price adjustments across MAZ markets that delivered a $12 million profit impact.",
+      "Grounds monthly, quarterly and long-range commercial plans in data and pricing, pack and mix scenario analysis.",
+      "Evaluates price-pack architecture, rate and mix changes through scenario simulation to optimise pricing strategy.",
+      "Built an advanced RGM simulator to optimise short- and long-term pricing strategies for revenue and profit growth.",
+      "Rolled the tool out across MAZ countries; it was later scaled into a cloud-based revenue management product.",
+      "Drives tool adoption through market-team training, ongoing enhancements and close engagement with local teams.",
+      "Leads RGM analytics with Data Scientists, producing price elasticities and sourcing matrices for pricing decisions."
     ],
     "skills": [
       "$12M Profit Impact",
-      "Lead Product Development",
-      "RGM Simulator Cloud Product",
-      "Price Elasticity Matrices",
-      "International Pricing Strategy"
+      "RGM Simulator",
+      "Cloud RM Product",
+      "Price Elasticity & Sourcing Matrices",
+      "MAZ Pricing Strategy"
     ],
-    "impactMetric": "$12M Profit Impact in Global Markets"
+    "impactMetric": "$12M Profit Impact across MAZ Markets",
+    "highlightGroups": [
+      {
+        "heading": "Pricing Strategy & Commercial Planning",
+        "items": [
+          "Shapes pricing strategy: recommended 2023 price adjustments across MAZ markets that delivered a $12 million profit impact.",
+          "Grounds monthly, quarterly and long-range commercial plans in data and pricing, pack and mix scenario analysis.",
+          "Evaluates price-pack architecture, rate and mix changes through scenario simulation to optimise pricing strategy."
+        ]
+      },
+      {
+        "heading": "RGM Tools & Delivery at Scale",
+        "items": [
+          "Built an advanced RGM simulator to optimise short- and long-term pricing strategies for revenue and profit growth.",
+          "Rolled the tool out across MAZ countries; it was later scaled into a cloud-based revenue management product.",
+          "Drives tool adoption through market-team training, ongoing enhancements and close engagement with local teams.",
+          "Leads RGM analytics with Data Scientists, producing price elasticities and sourcing matrices for pricing decisions."
+        ]
+      }
+    ]
   },
   {
     "id": "pepsico",
     "company": "PepsiCo",
-    "role": "Senior Manager - Revenue Management and Sales Transformation",
+    "role": "Senior Manager, Revenue Management & Sales Transformation",
     "period": "Apr’22 – Aug’22",
     "location": "India",
-    "summary": "Led strategic revenue optimization initiatives, promotional optimization, and competitor benchmarking.",
+    "summary": "",
     "keyHighlights": [
-      "Led strategic revenue optimization initiatives, including promotional optimization and competitor benchmarking, driving revenue growth and profitability.",
-      "Conducted market research and analytics to refine brand positioning, pricing, and product architecture, enhancing brand equity.",
-      "Developed robust brand ladder and Price Pack Architecture (PPA) models to streamline decision-making and improve operational efficiency.",
-      "Collaborated cross-functionally to align brand and pricing strategies with business objectives and market regulations.",
-      "Performed statistical and trend analyses, identifying growth opportunities and recommending actionable strategies."
+      "Led revenue optimisation initiatives, including promotion optimisation and competitor benchmarking, to drive revenue growth and profitability.",
+      "Built Price Pack Architecture (PPA) and brand ladder models that streamlined decision-making and improved operational efficiency.",
+      "Refined brand positioning, pricing and product architecture through market research and analytics, aligning them with business objectives and market regulations.",
+      "Identified growth opportunities through statistical and trend analysis, and supported team capability through structured training programmes."
     ],
     "skills": [
       "Brand Laddering",
       "PPA Models",
-      "Promotional Optimization",
-      "Competitor Benchmarking"
+      "Promotion Optimisation",
+      "Competitor Benchmarking",
+      "Capability Training"
     ],
-    "impactMetric": "Price Pack Architecture Restructuring"
+    "impactMetric": "Price Pack Architecture Restructuring",
+    "highlightGroups": [
+      {
+        "heading": "",
+        "items": [
+          "Led revenue optimisation initiatives, including promotion optimisation and competitor benchmarking, to drive revenue growth and profitability.",
+          "Built Price Pack Architecture (PPA) and brand ladder models that streamlined decision-making and improved operational efficiency.",
+          "Refined brand positioning, pricing and product architecture through market research and analytics, aligning them with business objectives and market regulations.",
+          "Identified growth opportunities through statistical and trend analysis, and supported team capability through structured training programmes."
+        ]
+      }
+    ]
   },
   {
     "id": "nielseniq",
-    "company": "Nielsen IQ",
-    "role": "Analytics Manager - RGM Analytics",
+    "company": "NielsenIQ",
+    "role": "Analytics Manager, RGM Analytics",
     "period": "Nov’19 – Apr’22",
     "location": "India",
-    "summary": "Leveraged machine learning and statistical modeling for leading CPG global giants (P&G, Coca-Cola, Unilever, J&J, Heineken).",
+    "summary": "Client-facing RGM/NRM advisory for global CPG leaders including P&G, Coca-Cola, Unilever, J&J and Heineken.",
     "keyHighlights": [
-      "Leveraged advanced machine learning and statistical modeling techniques to deliver comprehensive Price and Promotion analytics solutions for leading CPG clients (P&G, Coca-Cola, Unilever, J&J, Heineken).",
-      "Consistently delivered revenue and profit efficiencies of 5%-10% across engagements through analytical-driven pricing decisions.",
-      "Guided strategic client dialogues on 1yp/3yp strategies, cementing long-term partnerships and securing an NPS score of 90+ consistently.",
-      "Advised clients on attack and defend pricing strategies based on price sensitivity matrices and conducted simulation workshops to drive capability adoption.",
-      "Managed team resources for optimal project delivery, talent assessments, and fostering a culture of performance excellence."
+      "Translated client business problems into analytical ones and solved them with machine learning, statistical models and descriptive analysis, using a “Discuss, Define, Deliver” approach.",
+      "Established an analytical approach to pricing decisions in most engagements and ran pricing simulations for target scenarios that improved revenue and profit.",
+      "Shaped clients’ 1-year pricing strategies (1YP), using own- and cross-price elasticities (price sensitivity matrix) to set attack-and-defend pricing against competitor actions.",
+      "Advised on promotion effectiveness and ROI and the impact of price changes; ran simulation workshops that built client capability.",
+      "Led strategic conversations with FMCG client leadership on profit, revenue and margin, recommending actions built on revenue management levers.",
+      "Kept open channels with top-level client stakeholders, building long-term partnerships and creating new business opportunities.",
+      "Managed team resourcing for timely delivery; assessed and developed talent, set PPR objectives and gave ongoing performance feedback.",
+      "Built a diverse team culture in which people were challenged, respected and rewarded."
     ],
     "skills": [
-      "5-10% Profit Efficiencies",
-      "Lead Data Science and Consulting Team",
-      "NPS 90+",
-      "CPG Giants (P&G, Unilever)",
-      "Attacking Pricing Workshops"
+      "Global CPG Client Advisory",
+      "Attack & Defend Pricing",
+      "Pricing Simulation Workshops",
+      "Promotion Effectiveness & ROI",
+      "Team Leadership"
     ],
-    "impactMetric": "90+ NPS & 5-10% Revenue Gains"
+    "impactMetric": "RGM Advisory for Global CPG Leaders",
+    "highlightGroups": [
+      {
+        "heading": "Client Advisory on Pricing & Promotion",
+        "items": [
+          "Translated client business problems into analytical ones and solved them with machine learning, statistical models and descriptive analysis, using a “Discuss, Define, Deliver” approach.",
+          "Established an analytical approach to pricing decisions in most engagements and ran pricing simulations for target scenarios that improved revenue and profit."
+        ]
+      },
+      {
+        "heading": "Competitive Pricing Strategy & Simulation",
+        "items": [
+          "Shaped clients’ 1-year pricing strategies (1YP), using own- and cross-price elasticities (price sensitivity matrix) to set attack-and-defend pricing against competitor actions.",
+          "Advised on promotion effectiveness and ROI and the impact of price changes; ran simulation workshops that built client capability."
+        ]
+      },
+      {
+        "heading": "Senior Client Relationships & Growth",
+        "items": [
+          "Led strategic conversations with FMCG client leadership on profit, revenue and margin, recommending actions built on revenue management levers.",
+          "Kept open channels with top-level client stakeholders, building long-term partnerships and creating new business opportunities."
+        ]
+      },
+      {
+        "heading": "Team Leadership & Talent Development",
+        "items": [
+          "Managed team resourcing for timely delivery; assessed and developed talent, set PPR objectives and gave ongoing performance feedback.",
+          "Built a diverse team culture in which people were challenged, respected and rewarded."
+        ]
+      }
+    ]
   },
   {
     "id": "tcs",
-    "company": "Tata Consultancy Services (TCS)",
-    "role": "Senior Business Analyst - Analytics & Insight",
+    "company": "Tata Consultancy Services",
+    "role": "Senior Business Analyst, Analytics & Insight",
     "period": "Feb’13 – Oct’19",
     "location": "India",
-    "summary": "Managed analytics team focused on RGM modeling, delivering 26% productivity gain and multiple award-winning models.",
+    "summary": "",
     "keyHighlights": [
-      "Managed and led an analytics team focused on Revenue Growth Management (RGM) modeling, achieving a 26% increase in productivity and 5% improvement in quality.",
-      "Spearheaded strategic client engagements supporting 1-year and 3-year revenue management initiatives.",
-      "Developed interactive dashboards and strategic models, significantly optimizing promotional effectiveness and promo ROI.",
-      "Facilitated effective stakeholder collaboration, ensuring timely delivery and recognized multiple times for process innovation."
+      "Led an analytics team delivering RGM modelling, lifting productivity by 26% and quality by 5% through process improvement.",
+      "Supported clients’ 1-year and 3-year revenue management initiatives.",
+      "Built interactive dashboards and models that improved promotion effectiveness and promo ROI.",
+      "Led strategic client engagements with timely delivery and continuous improvement.",
+      "Recognised multiple times for exemplary performance and process innovation."
     ],
     "skills": [
       "26% Productivity Gain",
@@ -112,25 +200,47 @@
       "Promo ROI Modeling",
       "Team Leadership"
     ],
-    "impactMetric": "26% Productivity Increase"
+    "impactMetric": "26% Productivity Increase",
+    "highlightGroups": [
+      {
+        "heading": "",
+        "items": [
+          "Led an analytics team delivering RGM modelling, lifting productivity by 26% and quality by 5% through process improvement.",
+          "Supported clients’ 1-year and 3-year revenue management initiatives.",
+          "Built interactive dashboards and models that improved promotion effectiveness and promo ROI.",
+          "Led strategic client engagements with timely delivery and continuous improvement.",
+          "Recognised multiple times for exemplary performance and process innovation."
+        ]
+      }
+    ]
   },
   {
     "id": "other-exp",
-    "company": "KIFS / Jhaveri / Sharekhan",
-    "role": "Research Executive / Equity Research / Client Relations",
+    "company": "KIFS Securities / Jhaveri Securities / Sharekhan",
+    "role": "Earlier career in financial markets",
     "period": "Dec’07 – Jan’13",
     "location": "India",
-    "summary": "Prior foundation in equity research, financial analysis, and financial market modeling.",
+    "summary": "Earlier career in financial markets (2007–2013): research, equity research and client relationships.",
     "keyHighlights": [
-      "Research Executive at KIFS Securities (Nov'10 to Jan'13 - 2yr 2m).",
-      "Equity Research Intern at Jhaveri Securities Ltd. (Aug'10 to Nov'10 - 4m).",
-      "Client Relationship Executive at Sharekhan Ltd. (Dec'07 to Mar'09 - 1yr 4m)."
+      "Research Executive, KIFS Securities (Nov’10 – Jan’13).",
+      "Equity Research Intern, Jhaveri Securities (Aug’10 – Nov’10).",
+      "Client Relationship Executive, Sharekhan (Dec’07 – Mar’09)."
     ],
     "skills": [
       "Equity Research",
       "Financial Modeling",
       "Market Analysis"
     ],
-    "impactMetric": "Financial Foundation"
+    "impactMetric": "Financial Foundation",
+    "highlightGroups": [
+      {
+        "heading": "",
+        "items": [
+          "Research Executive, KIFS Securities (Nov’10 – Jan’13).",
+          "Equity Research Intern, Jhaveri Securities (Aug’10 – Nov’10).",
+          "Client Relationship Executive, Sharekhan (Dec’07 – Mar’09)."
+        ]
+      }
+    ]
   }
 ]
