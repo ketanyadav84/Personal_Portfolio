@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Sun, Moon, FileText, Menu, X } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/resumeData';
 import { tabLink } from './navLink';
+import { TOOL_TABS, TabId } from '../seo';
 
 interface HeaderProps {
   darkMode: boolean;
@@ -34,7 +35,7 @@ export const Header: React.FC<HeaderProps> = ({
     { name: 'About', id: 'about' },
     { name: 'Capabilities', id: 'capabilities' },
     { name: 'Experience', id: 'experience' },
-    { name: 'RGM Simulator', id: 'simulator' },
+    { name: 'Free Tools', id: 'tools' },
     { name: 'Blog Insights', id: 'blog' },
     { name: 'Contact', id: 'contact' },
   ];
@@ -93,7 +94,7 @@ export const Header: React.FC<HeaderProps> = ({
             }`}
           >
             {navLinks.map((link) => {
-              const isActive = activeTab === link.id;
+              const isActive = activeTab === link.id || (link.id === 'tools' && TOOL_TABS.includes(activeTab as TabId));
               return (
                 <a
                   key={link.id}
@@ -193,7 +194,7 @@ export const Header: React.FC<HeaderProps> = ({
         >
           <div className="flex flex-col space-y-1.5">
             {navLinks.map((link) => {
-              const isActive = activeTab === link.id;
+              const isActive = activeTab === link.id || (link.id === 'tools' && TOOL_TABS.includes(activeTab as TabId));
               return (
                 <a
                   key={link.id}

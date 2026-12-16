@@ -48,7 +48,10 @@ export const Footer: React.FC<FooterProps> = ({ onOpenResumeModal, setActiveTab 
               <a {...tabLink('about', handleNav)} className="text-left hover:text-blue-400 transition-colors">About Me</a>
               <a {...tabLink('capabilities', handleNav)} className="text-left hover:text-blue-400 transition-colors">Capabilities</a>
               <a {...tabLink('experience', handleNav)} className="text-left hover:text-blue-400 transition-colors">Experience</a>
-              <a {...tabLink('simulator', handleNav)} className="text-left hover:text-blue-400 transition-colors">RGM Simulator</a>
+              <a {...tabLink('tools', handleNav)} className="text-left hover:text-blue-400 transition-colors">Free RGM Tools</a>
+              <a {...tabLink('tool-elasticity', handleNav)} className="text-left hover:text-blue-400 transition-colors">Price Elasticity Calculator</a>
+              <a {...tabLink('tool-promo', handleNav)} className="text-left hover:text-blue-400 transition-colors">Promotion ROI Calculator</a>
+              <a {...tabLink('simulator', handleNav)} className="text-left hover:text-blue-400 transition-colors">RGM Pricing Simulator</a>
               <a {...tabLink('blog', handleNav)} className="text-left hover:text-blue-400 transition-colors">Blog Insights</a>
               <a {...tabLink('contact', handleNav)} className="text-left hover:text-blue-400 transition-colors">Contact</a>
               <button onClick={onOpenResumeModal} className="text-left text-blue-400 hover:underline">
