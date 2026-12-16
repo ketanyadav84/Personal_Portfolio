@@ -3,7 +3,7 @@
     "id": "tiger-analytics",
     "company": "Tiger Analytics",
     "role": "Program Lead",
-    "period": "Sep’24 - Present",
+    "period": "Sep’24 – Present",
     "location": "Bengaluru, India",
     "summary": "Leads RGM programme delivery for one of the world’s largest QSR brands (client confidential).",
     "keyHighlights": [
@@ -21,7 +21,30 @@
       "Senior Stakeholder Advisory",
       "Cross-Functional Leadership"
     ],
-    "impactMetric": "Global QSR RGM Programme Delivery"
+    "impactMetric": "Global QSR RGM Programme Delivery",
+    "highlightGroups": [
+      {
+        "heading": "Pricing & Promotion Solutions",
+        "items": [
+          "Designs promotion personalisation at the most granular level for the client’s digital channel, turning commercial questions into segmentation, price-sensitivity and promotion-optimisation approaches.",
+          "Plans and runs promotional experiments that expand the promotion universe and identify high-ROI promotions for future large-scale execution."
+        ]
+      },
+      {
+        "heading": "Programme Delivery & Governance",
+        "items": [
+          "Leads end-to-end market delivery: defines the scope of work and business requirements, and translates them for the development and data science teams.",
+          "Owns delivery planning and resourcing; oversees day-to-day delivery against quality and SLAs, with governance and reporting that support stakeholder decisions."
+        ]
+      },
+      {
+        "heading": "Stakeholder Advisory & Adoption",
+        "items": [
+          "Advises the client’s Global RGM Senior Director and Director, and market RGM Senior Managers and Directors, keeping outputs usable, interpretable and aligned to execution.",
+          "Directs cross-functional Data Science, Engineering and App Development teams to turn business needs into scalable analytics solutions."
+        ]
+      }
+    ]
   },
   {
     "id": "ab-inbev",
