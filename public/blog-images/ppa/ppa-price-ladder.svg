@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t2 d2">
+<title id="t2">Price ladder: current range vs re-architected range</title>
+<desc id="d2">Price per 100 g by pack size. Current: 30 g at 10 (33.3), 90 g at 25 (27.8), 200 g at 50 (25.0). Re-architected: 30 g held at 10 (33.3), 90 g at 28 (31.1), 200 g at 52 (26.0), new 300 g at 65 (21.7). Illustrative numbers.</desc>
+<rect width="1200" height="680" rx="16" fill="#ffffff"/>
+<text x="60" y="62" font-size="30" font-weight="800" fill="#191919">Price ladder: current vs re-architected range</text>
+<text x="60" y="96" font-size="19" fill="#666666">Price per 100 g by pack size. Labels show shelf price. Illustrative example.</text>
+<line x1="110" x2="1080" y1="580.0" y2="580.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="96" y="586.0" text-anchor="end" font-size="16" fill="#666666">20</text>
+<line x1="110" x2="1080" y1="436.7" y2="436.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="96" y="442.7" text-anchor="end" font-size="16" fill="#666666">25</text>
+<line x1="110" x2="1080" y1="293.3" y2="293.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="96" y="299.3" text-anchor="end" font-size="16" fill="#666666">30</text>
+<line x1="110" x2="1080" y1="150.0" y2="150.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="96" y="156.0" text-anchor="end" font-size="16" fill="#666666">35</text>
+<text x="110.0" y="610" text-anchor="middle" font-size="16" fill="#666666">0 g</text>
+<text x="261.6" y="610" text-anchor="middle" font-size="16" fill="#666666">50 g</text>
+<text x="413.1" y="610" text-anchor="middle" font-size="16" fill="#666666">100 g</text>
+<text x="564.7" y="610" text-anchor="middle" font-size="16" fill="#666666">150 g</text>
+<text x="716.2" y="610" text-anchor="middle" font-size="16" fill="#666666">200 g</text>
+<text x="867.8" y="610" text-anchor="middle" font-size="16" fill="#666666">250 g</text>
+<text x="1019.4" y="610" text-anchor="middle" font-size="16" fill="#666666">300 g</text>
+<line x1="110" x2="1080" y1="580" y2="580" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="595.0" y="646" text-anchor="middle" font-size="17" fill="#666666">Pack size</text>
+<text transform="translate(40 365.0) rotate(-90)" text-anchor="middle" font-size="17" fill="#666666">Price per 100 g</text>
+<path d="M200.9,197.8 L382.8,357.0 L716.2,436.7" fill="none" stroke="#257de0" stroke-width="3" stroke-dasharray="8 6" stroke-linejoin="round"/>
+<circle cx="200.9" cy="197.8" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="382.8" cy="357.0" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="716.2" cy="436.7" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2.5"/>
+<path d="M200.9,197.8 L382.8,261.5 L716.2,408.0 L1019.4,532.2" fill="none" stroke="#f47230" stroke-width="3"  stroke-linejoin="round"/>
+<circle cx="200.9" cy="197.8" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="382.8" cy="261.5" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="716.2" cy="408.0" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="1019.4" cy="532.2" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2.5"/>
+<text x="216.9" y="183.8" text-anchor="start" font-size="16" font-weight="600" fill="#191919">Single 30 g: 10 (held)</text>
+<text x="382.8" y="389.0" text-anchor="middle" font-size="16" font-weight="600" fill="#191919">Sharing 25 → 28</text>
+<text x="716.2" y="468.7" text-anchor="middle" font-size="16" font-weight="600" fill="#191919">Family 50 → 52</text>
+<text x="1023.4" y="566.2" text-anchor="end" font-size="16" font-weight="600" fill="#191919">New 300 g at 65</text>
+<line x1="750" x2="790" y1="136" y2="136" stroke="#257de0" stroke-width="3" stroke-dasharray="8 6"/><circle cx="770" cy="136" r="6" fill="#257de0"/>
+<text x="802" y="142" font-size="17" fill="#191919">Current range</text>
+<line x1="940" x2="980" y1="136" y2="136" stroke="#f47230" stroke-width="3"/><circle cx="960" cy="136" r="6" fill="#f47230"/>
+<text x="992" y="142" font-size="17" fill="#191919">Re-architected</text>
+</svg>

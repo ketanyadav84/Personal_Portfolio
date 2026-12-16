@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t3 d3">
+<title id="t3">How to run a PPA project in eight steps</title>
+<desc id="d3">Define scope and objective; build the data foundation; map current architecture; estimate elasticities; generate options; simulate scenarios; validate with customers and operations; launch, measure and adjust.</desc>
+<rect width="1200" height="520" rx="16" fill="#ffffff"/>
+<text x="60" y="62" font-size="30" font-weight="800" fill="#191919">Running a PPA project: eight steps</text>
+<text x="60" y="96" font-size="19" fill="#666666">Diagnose (1 to 4), design (5 and 6), deliver (7 and 8)</text>
+<rect x="60" y="140" width="240" height="130" rx="14" fill="#eef4fc" stroke="#c9dcf5" stroke-width="2"/>
+<text x="82" y="180" font-size="18" font-weight="800" fill="#666666">01</text>
+<text x="82" y="216" font-size="21" font-weight="700" fill="#191919">Define scope</text>
+<text x="82" y="244" font-size="21" font-weight="700" fill="#191919">&amp; objective</text>
+<path d="M308,205.0 L330,205.0" stroke="#9ca3af" stroke-width="2.5"/><path d="M324,199.0 L332,205.0 L324,211.0" fill="none" stroke="#9ca3af" stroke-width="2.5"/>
+<rect x="340" y="140" width="240" height="130" rx="14" fill="#eef4fc" stroke="#c9dcf5" stroke-width="2"/>
+<text x="362" y="180" font-size="18" font-weight="800" fill="#666666">02</text>
+<text x="362" y="216" font-size="21" font-weight="700" fill="#191919">Build the</text>
+<text x="362" y="244" font-size="21" font-weight="700" fill="#191919">data foundation</text>
+<path d="M588,205.0 L610,205.0" stroke="#9ca3af" stroke-width="2.5"/><path d="M604,199.0 L612,205.0 L604,211.0" fill="none" stroke="#9ca3af" stroke-width="2.5"/>
+<rect x="620" y="140" width="240" height="130" rx="14" fill="#eef4fc" stroke="#c9dcf5" stroke-width="2"/>
+<text x="642" y="180" font-size="18" font-weight="800" fill="#666666">03</text>
+<text x="642" y="216" font-size="21" font-weight="700" fill="#191919">Map current</text>
+<text x="642" y="244" font-size="21" font-weight="700" fill="#191919">architecture</text>
+<path d="M868,205.0 L890,205.0" stroke="#9ca3af" stroke-width="2.5"/><path d="M884,199.0 L892,205.0 L884,211.0" fill="none" stroke="#9ca3af" stroke-width="2.5"/>
+<rect x="900" y="140" width="240" height="130" rx="14" fill="#eef4fc" stroke="#c9dcf5" stroke-width="2"/>
+<text x="922" y="180" font-size="18" font-weight="800" fill="#666666">04</text>
+<text x="922" y="216" font-size="21" font-weight="700" fill="#191919">Estimate</text>
+<text x="922" y="244" font-size="21" font-weight="700" fill="#191919">elasticities</text>
+<rect x="60" y="340" width="240" height="130" rx="14" fill="#fff1ea" stroke="#fbd3bf" stroke-width="2"/>
+<text x="82" y="380" font-size="18" font-weight="800" fill="#666666">05</text>
+<text x="82" y="416" font-size="21" font-weight="700" fill="#191919">Generate</text>
+<text x="82" y="444" font-size="21" font-weight="700" fill="#191919">options</text>
+<path d="M308,405.0 L330,405.0" stroke="#9ca3af" stroke-width="2.5"/><path d="M324,399.0 L332,405.0 L324,411.0" fill="none" stroke="#9ca3af" stroke-width="2.5"/>
+<rect x="340" y="340" width="240" height="130" rx="14" fill="#fff1ea" stroke="#fbd3bf" stroke-width="2"/>
+<text x="362" y="380" font-size="18" font-weight="800" fill="#666666">06</text>
+<text x="362" y="416" font-size="21" font-weight="700" fill="#191919">Simulate</text>
+<text x="362" y="444" font-size="21" font-weight="700" fill="#191919">scenarios</text>
+<path d="M588,405.0 L610,405.0" stroke="#9ca3af" stroke-width="2.5"/><path d="M604,399.0 L612,405.0 L604,411.0" fill="none" stroke="#9ca3af" stroke-width="2.5"/>
+<rect x="620" y="340" width="240" height="130" rx="14" fill="#eaf7f1" stroke="#bfe8d6" stroke-width="2"/>
+<text x="642" y="380" font-size="18" font-weight="800" fill="#666666">07</text>
+<text x="642" y="416" font-size="21" font-weight="700" fill="#191919">Validate with</text>
+<text x="642" y="444" font-size="21" font-weight="700" fill="#191919">customers &amp; ops</text>
+<path d="M868,405.0 L890,405.0" stroke="#9ca3af" stroke-width="2.5"/><path d="M884,399.0 L892,405.0 L884,411.0" fill="none" stroke="#9ca3af" stroke-width="2.5"/>
+<rect x="900" y="340" width="240" height="130" rx="14" fill="#eaf7f1" stroke="#bfe8d6" stroke-width="2"/>
+<text x="922" y="380" font-size="18" font-weight="800" fill="#666666">08</text>
+<text x="922" y="416" font-size="21" font-weight="700" fill="#191919">Launch, measure</text>
+<text x="922" y="444" font-size="21" font-weight="700" fill="#191919">&amp; adjust</text>
+<path d="M1020.0,276 L1020.0,305 L180.0,305 L180.0,330" fill="none" stroke="#9ca3af" stroke-width="2.5"/><path d="M174.0,324 L180.0,332 L186.0,324" fill="none" stroke="#9ca3af" stroke-width="2.5"/>
+</svg>
