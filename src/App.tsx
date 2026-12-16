@@ -13,7 +13,10 @@ import { SEOHead } from './components/SEOHead';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { tabLink } from './components/navLink';
-import { Route, parsePath, pathForRoute, pathForTab } from './seo';
+import { ToolsHub } from './components/tools/ToolsHub';
+import { ElasticityCalculator } from './components/tools/ElasticityCalculator';
+import { PromoRoiCalculator } from './components/tools/PromoRoiCalculator';
+import { TOOL_TABS, Route, parsePath, pathForRoute, pathForTab } from './seo';
 
 export default function App({ initialPath }: { initialPath?: string } = {}) {
   const [darkMode, setDarkMode] = useState<boolean>(() => {
@@ -69,12 +72,13 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
     { id: 'about', label: 'About & Bio' },
     { id: 'capabilities', label: 'Capabilities' },
     { id: 'experience', label: 'Experience' },
-    { id: 'simulator', label: 'RGM Simulator' },
+    { id: 'tools', label: 'Free Tools' },
     { id: 'blog', label: 'Blog Insights' },
     { id: 'contact', label: 'Contact' },
   ];
 
-  const currentTabIdx = tabsList.findIndex((t) => t.id === activeTab);
+  const navTab = TOOL_TABS.includes(activeTab) ? 'tools' : activeTab;
+  const currentTabIdx = tabsList.findIndex((t) => t.id === navTab);
   const prevTab = currentTabIdx > 0 ? tabsList[currentTabIdx - 1] : null;
   const nextTab = currentTabIdx < tabsList.length - 1 ? tabsList[currentTabIdx + 1] : null;
 
@@ -105,6 +109,12 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
             <RGMCalculatorWidget />
           </div>
         );
+      case 'tools':
+        return <ToolsHub onNavigate={handleTabChange} />;
+      case 'tool-elasticity':
+        return <ElasticityCalculator onNavigate={handleTabChange} />;
+      case 'tool-promo':
+        return <PromoRoiCalculator onNavigate={handleTabChange} />;
       case 'portfolio':
         return (
           <div className="pt-24 min-h-[70vh]">

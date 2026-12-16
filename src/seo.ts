@@ -8,7 +8,20 @@ export const SITE_URL = 'https://www.ketan-yadav.com';
 export const SITE_NAME = 'Ketan Yadav';
 export const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 
-export type TabId = 'about' | 'capabilities' | 'experience' | 'simulator' | 'portfolio' | 'blog' | 'contact';
+export type TabId =
+  | 'about'
+  | 'capabilities'
+  | 'experience'
+  | 'simulator'
+  | 'portfolio'
+  | 'blog'
+  | 'contact'
+  | 'tools'
+  | 'tool-elasticity'
+  | 'tool-promo';
+
+/** Tabs that belong to the "Free Tools" area (for nav highlighting). */
+export const TOOL_TABS: TabId[] = ['tools', 'simulator', 'tool-elasticity', 'tool-promo'];
 
 export const TAB_PATHS: Record<TabId, string> = {
   about: '/',
@@ -18,6 +31,9 @@ export const TAB_PATHS: Record<TabId, string> = {
   portfolio: '/portfolio',
   blog: '/blog',
   contact: '/contact',
+  tools: '/tools',
+  'tool-elasticity': '/tools/price-elasticity-calculator',
+  'tool-promo': '/tools/promotion-roi-calculator',
 };
 
 export interface Route {
@@ -141,6 +157,24 @@ const TAB_META: Record<TabId, { title: string; description: string; crumb: strin
       'Practical articles on Revenue Growth Management: price pack architecture, price elasticity, promotion ROI, trade spend and commercial analytics.',
     crumb: 'Blog',
   },
+  tools: {
+    title: 'Free Revenue Growth Management Calculators & Tools | Ketan Yadav',
+    description:
+      'Free RGM calculators for CPG and FMCG teams: price elasticity of demand, promotion ROI and a pricing simulator. No sign-up needed.',
+    crumb: 'Free Tools',
+  },
+  'tool-elasticity': {
+    title: 'Price Elasticity of Demand Calculator (Arc & Simple Formula) | Free Tool',
+    description:
+      'Free price elasticity calculator: enter price and volume before and after a change to get arc and simple elasticity, revenue and profit impact, and break-even volume.',
+    crumb: 'Price Elasticity Calculator',
+  },
+  'tool-promo': {
+    title: 'Promotion ROI Calculator for CPG & Trade Promotions | Free Tool',
+    description:
+      'Free trade promotion ROI calculator: incremental profit, ROI and break-even lift after subsidised baseline, cannibalisation and post-promotion dip.',
+    crumb: 'Promotion ROI Calculator',
+  },
   contact: {
     title: 'Contact Ketan Yadav | RGM Consulting, Workshops & Hiring',
     description:
@@ -199,7 +233,27 @@ export function metaForRoute(route: Route): PageMeta {
   const path = pathForTab(route.tab);
   const jsonLd: object[] = [PERSON_SCHEMA];
   if (route.tab === 'about') jsonLd.push(WEBSITE_SCHEMA);
-  else jsonLd.push(breadcrumb([{ name: 'Home', path: '/' }, { name: m.crumb, path }]));
+  else if (route.tab === 'tool-elasticity' || route.tab === 'tool-promo') {
+    jsonLd.push(
+      breadcrumb([
+        { name: 'Home', path: '/' },
+        { name: 'Free Tools', path: '/tools' },
+        { name: m.crumb, path },
+      ]),
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebApplication',
+        name: m.crumb,
+        url: `${SITE_URL}${path}`,
+        description: m.description,
+        applicationCategory: 'BusinessApplication',
+        operatingSystem: 'Any (web browser)',
+        isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        author: { '@id': `${SITE_URL}/#person` },
+      }
+    );
+  } else jsonLd.push(breadcrumb([{ name: 'Home', path: '/' }, { name: m.crumb, path }]));
   return {
     path,
     title: m.title,
