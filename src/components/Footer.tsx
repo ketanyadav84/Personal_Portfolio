@@ -1,4 +1,5 @@
 import React from 'react';
+import { tabLink } from './navLink';
 import { PERSONAL_INFO } from '../data/resumeData';
 import { ArrowUp, Mail, Linkedin, Heart } from 'lucide-react';
 
@@ -44,12 +45,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenResumeModal, setActiveTab 
           <div className="md:col-span-4 space-y-3">
             <p className="text-xs font-bold uppercase tracking-widest text-slate-400">Navigation Links</p>
             <div className="grid grid-cols-2 gap-2 text-xs text-slate-300">
-              <button onClick={() => handleNav('about')} className="text-left hover:text-blue-400 transition-colors">About Me</button>
-              <button onClick={() => handleNav('capabilities')} className="text-left hover:text-blue-400 transition-colors">Capabilities</button>
-              <button onClick={() => handleNav('experience')} className="text-left hover:text-blue-400 transition-colors">Experience</button>
-              <button onClick={() => handleNav('simulator')} className="text-left hover:text-blue-400 transition-colors">RGM Simulator</button>
-              <button onClick={() => handleNav('blog')} className="text-left hover:text-blue-400 transition-colors">Blog Insights</button>
-              <button onClick={() => handleNav('contact')} className="text-left hover:text-blue-400 transition-colors">Contact</button>
+              <a {...tabLink('about', handleNav)} className="text-left hover:text-blue-400 transition-colors">About Me</a>
+              <a {...tabLink('capabilities', handleNav)} className="text-left hover:text-blue-400 transition-colors">Capabilities</a>
+              <a {...tabLink('experience', handleNav)} className="text-left hover:text-blue-400 transition-colors">Experience</a>
+              <a {...tabLink('simulator', handleNav)} className="text-left hover:text-blue-400 transition-colors">RGM Simulator</a>
+              <a {...tabLink('blog', handleNav)} className="text-left hover:text-blue-400 transition-colors">Blog Insights</a>
+              <a {...tabLink('contact', handleNav)} className="text-left hover:text-blue-400 transition-colors">Contact</a>
               <button onClick={onOpenResumeModal} className="text-left text-blue-400 hover:underline">
                 Resume PDF
               </button>

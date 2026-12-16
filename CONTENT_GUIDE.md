@@ -129,6 +129,12 @@ Each article supports standard **Markdown formatting** (headings `#`, bold `**te
 }
 ```
 
+**SEO notes for articles**
+- The `slug` becomes the article's web address: `https://www.ketan-yadav.com/blog/<slug>`. Use lowercase words and hyphens only, and **don't change a slug after publishing** (it breaks links and resets Google ranking).
+- The `summary` is used as the Google search snippet and the LinkedIn preview text. Keep it under ~155 characters.
+- The `date` must stay in the `Month DD, YYYY` format (it feeds the published date Google sees).
+- New articles are automatically added to `sitemap.xml` and pre-rendered on the next deploy. Page titles and descriptions for the main tabs live in `src/seo.ts`.
+
 ---
 
 ## 💡 Quick Tips for JSON Editing

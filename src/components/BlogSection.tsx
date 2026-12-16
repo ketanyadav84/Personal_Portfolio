@@ -3,12 +3,27 @@ import Markdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { BLOG_POSTS } from '../data/blogData';
 import { BlogPost } from '../types';
+import { pathForPost } from '../seo';
 import { Search, Clock, Calendar, BookOpen, X, Share2, Bookmark, BookmarkCheck, ArrowRight, Calculator } from 'lucide-react';
 
-export const BlogSection: React.FC = () => {
+interface BlogSectionProps {
+  /** Slug of the article to show (driven by the URL, e.g. /blog/<slug>). */
+  activeSlug?: string | null;
+  /** Called to open an article (slug) or close it (null). */
+  onOpenPost?: (slug: string | null) => void;
+}
+
+export const BlogSection: React.FC<BlogSectionProps> = ({ activeSlug = null, onOpenPost }) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
-  const [activePost, setActivePost] = useState<BlogPost | null>(null);
+  const [localSlug, setLocalSlug] = useState<string | null>(null);
+  const currentSlug = onOpenPost ? activeSlug : localSlug;
+  const activePost: BlogPost | null = BLOG_POSTS.find((p) => p.slug === currentSlug) ?? null;
+  const setActivePost = (post: BlogPost | null) => {
+    const slug = post ? post.slug : null;
+    if (onOpenPost) onOpenPost(slug);
+    else setLocalSlug(slug);
+  };
   const [bookmarks, setBookmarks] = useState<string[]>([]);
   const [copiedLink, setCopiedLink] = useState(false);
 
@@ -169,7 +184,9 @@ export const BlogSection: React.FC = () => {
                     </div>
 
                     <h3 className="text-lg font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors leading-snug">
-                      {post.title}
+                      <a href={pathForPost(post.slug)} onClick={(e) => e.preventDefault()}>
+                        {post.title}
+                      </a>
                     </h3>
 
                     <p className="text-xs text-slate-600 dark:text-slate-300 line-clamp-3 leading-relaxed">

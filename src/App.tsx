@@ -12,8 +12,10 @@ import { Footer } from './components/Footer';
 import { SEOHead } from './components/SEOHead';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { tabLink } from './components/navLink';
+import { Route, parsePath, pathForRoute, pathForTab } from './seo';
 
-export default function App() {
+export default function App({ initialPath }: { initialPath?: string } = {}) {
   const [darkMode, setDarkMode] = useState<boolean>(() => {
     if (typeof window !== 'undefined') {
       try {
@@ -27,7 +29,25 @@ export default function App() {
     return false;
   });
 
-  const [activeTab, setActiveTab] = useState<string>('about');
+  const [route, setRoute] = useState<Route>(() =>
+    parsePath(initialPath ?? (typeof window !== 'undefined' ? window.location.pathname : '/'))
+  );
+  const activeTab = route.tab;
+
+  // Browser back/forward buttons
+  useEffect(() => {
+    const onPop = () => setRoute(parsePath(window.location.pathname));
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+
+  const navigate = (next: Route) => {
+    const path = pathForRoute(next);
+    if (typeof window !== 'undefined' && window.location.pathname !== path) {
+      window.history.pushState(null, '', path);
+    }
+    setRoute(next);
+  };
   const [resumeModalOpen, setResumeModalOpen] = useState(false);
 
   useEffect(() => {
@@ -59,7 +79,7 @@ export default function App() {
   const nextTab = currentTabIdx < tabsList.length - 1 ? tabsList[currentTabIdx + 1] : null;
 
   const handleTabChange = (tabId: string) => {
-    setActiveTab(tabId);
+    navigate({ tab: parsePath(pathForTab(tabId)).tab, postSlug: null });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -94,7 +114,10 @@ export default function App() {
       case 'blog':
         return (
           <div className="pt-24 min-h-[70vh]">
-            <BlogSection />
+            <BlogSection
+              activeSlug={route.postSlug}
+              onOpenPost={(slug) => navigate({ tab: 'blog', postSlug: slug })}
+            />
           </div>
         );
       case 'contact':
@@ -111,7 +134,7 @@ export default function App() {
   return (
     <ErrorBoundary>
       <div className="min-h-screen bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300 selection:bg-blue-500 selection:text-white flex flex-col justify-between">
-        <SEOHead />
+        <SEOHead route={route} />
         <Header
           darkMode={darkMode}
           setDarkMode={setDarkMode}
@@ -128,14 +151,14 @@ export default function App() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div className="flex items-center justify-between pt-6 border-t border-slate-200 dark:border-slate-800 text-xs sm:text-sm">
               {prevTab ? (
-                <button
-                  onClick={() => handleTabChange(prevTab.id)}
+                <a
+                  {...tabLink(prevTab.id, handleTabChange)}
                   className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 font-semibold transition-all cursor-pointer"
                   id="prev-page-btn"
                 >
                   <ChevronLeft className="w-4 h-4 text-blue-600 dark:text-blue-400" />
                   <span>Previous: {prevTab.label}</span>
-                </button>
+                </a>
               ) : (
                 <div />
               )}
@@ -145,14 +168,14 @@ export default function App() {
               </span>
 
               {nextTab ? (
-                <button
-                  onClick={() => handleTabChange(nextTab.id)}
+                <a
+                  {...tabLink(nextTab.id, handleTabChange)}
                   className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 font-semibold transition-all ml-auto cursor-pointer"
                   id="next-page-btn"
                 >
                   <span>Next: {nextTab.label}</span>
                   <ChevronRight className="w-4 h-4 text-blue-600 dark:text-blue-400" />
-                </button>
+                </a>
               ) : (
                 <div />
               )}

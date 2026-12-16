@@ -1,71 +1,51 @@
-import React, { useEffect } from 'react';
-import { PERSONAL_INFO } from '../data/resumeData';
+import { useEffect } from 'react';
+import { Route, metaForRoute, SITE_URL } from '../seo';
 
-export const SEOHead: React.FC = () => {
+function setMeta(attr: 'name' | 'property', key: string, content: string) {
+  let el = document.head.querySelector(`meta[${attr}="${key}"]`) as HTMLMetaElement | null;
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attr, key);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', content);
+}
+
+/**
+ * Keeps <head> in sync with the current page during client-side navigation.
+ * The initial HTML for every page is already pre-rendered with the same tags
+ * at build time (scripts/prerender.mjs), so crawlers don't depend on this.
+ */
+export const SEOHead: React.FC<{ route: Route }> = ({ route }) => {
   useEffect(() => {
-    // Dynamic Page Title
-    document.title = `${PERSONAL_INFO.name} — Revenue Growth Management Leader`;
+    const meta = metaForRoute(route);
+    const url = `${SITE_URL}${meta.path}`;
+    document.title = meta.title;
+    setMeta('name', 'description', meta.description);
+    setMeta('property', 'og:title', meta.title);
+    setMeta('property', 'og:description', meta.description);
+    setMeta('property', 'og:url', url);
+    setMeta('property', 'og:type', meta.type);
+    setMeta('name', 'twitter:title', meta.title);
+    setMeta('name', 'twitter:description', meta.description);
 
-    // Standard Meta Tags
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute(
-        'content',
-        'Personal portfolio, work experience, RGM simulator tool, blog articles, and downloadable resume for Ketan Yadav, Revenue Growth Management leader in pricing & promotion analytics.'
-      );
-    } else {
-      const meta = document.createElement('meta');
-      meta.name = 'description';
-      meta.content = 'Personal portfolio, work experience, RGM simulator tool, blog articles, and downloadable resume for Ketan Yadav, Revenue Growth Management leader in pricing & promotion analytics.';
-      document.head.appendChild(meta);
+    let canonical = document.head.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
     }
+    canonical.href = url;
 
-    // JSON-LD Structured Data Schema for Person
-    const personSchema = {
-      '@context': 'https://schema.org',
-      '@type': 'Person',
-      'name': PERSONAL_INFO.name,
-      'jobTitle': PERSONAL_INFO.title,
-      'email': `mailto:${PERSONAL_INFO.email}`,
-      'telephone': PERSONAL_INFO.phone,
-      'address': {
-        '@type': 'PostalAddress',
-        'addressLocality': 'Bengaluru',
-        'addressCountry': 'India'
-      },
-      'alumniOf': [
-        {
-          '@type': 'EducationalOrganization',
-          'name': 'Indian School of Business (ISB) - Hyderabad'
-        },
-        {
-          '@type': 'EducationalOrganization',
-          'name': 'ICFAI University'
-        }
-      ],
-      'sameAs': [
-        PERSONAL_INFO.linkedIn
-      ],
-      'knowsAbout': [
-        'Revenue Growth Management',
-        'Price Elasticity Modeling',
-        'Price Pack Architecture',
-        'Trade Spend Optimization',
-        'FMCG Commercial Strategy',
-        'Program Governance'
-      ]
-    };
-
-    let script = document.getElementById('json-ld-person-schema') as HTMLScriptElement | null;
+    let script = document.getElementById('json-ld') as HTMLScriptElement | null;
     if (!script) {
       script = document.createElement('script');
-      script.id = 'json-ld-person-schema';
+      script.id = 'json-ld';
       script.type = 'application/ld+json';
       document.head.appendChild(script);
     }
-    script.textContent = JSON.stringify(personSchema);
-
-  }, []);
+    script.textContent = JSON.stringify(meta.jsonLd);
+  }, [route.tab, route.postSlug]);
 
   return null;
 };
