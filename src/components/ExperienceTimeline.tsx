@@ -61,32 +61,35 @@ export const ExperienceTimeline: React.FC = () => {
                 <div className="bg-slate-50 dark:bg-slate-800/80 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-700/80 hover:border-blue-500/50 transition-all duration-200 shadow-sm">
                   
                   {/* Top Header */}
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-200/60 dark:border-slate-700/60">
-                    <div>
-                      <div className="flex items-center gap-2">
+                  <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 pb-4 border-b border-slate-200/60 dark:border-slate-700/60">
+                    <div className="space-y-1.5">
+                      <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
                         <h3 className="text-xl font-bold text-slate-900 dark:text-white">
                           {item.company}
                         </h3>
+                        <span className="text-slate-400 dark:text-slate-500 font-normal" aria-hidden="true">
+                          |
+                        </span>
+                        <p className="text-sm font-semibold text-blue-600 dark:text-blue-400">
+                          {item.role}
+                        </p>
                       </div>
-                      <p className="text-sm font-semibold text-blue-600 dark:text-blue-400 mt-0.5">
-                        {item.role}
-                      </p>
+
+                      {/* Role Brief */}
+                      {item.summary && (
+                        <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
+                          {item.summary}
+                        </p>
+                      )}
                     </div>
 
-                    <div className="flex flex-wrap items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+                    <div className="flex flex-wrap items-center gap-3 text-xs text-slate-500 dark:text-slate-400 shrink-0">
                       <span className="flex items-center gap-1 font-medium bg-white dark:bg-slate-900 px-2.5 py-1 rounded-md border border-slate-200/60 dark:border-slate-700">
                         <Calendar className="w-3 h-3 text-blue-500" />
                         {item.period}
                       </span>
                     </div>
                   </div>
-
-                  {/* Role Brief */}
-                  {item.summary && (
-                    <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-3 font-medium">
-                      {item.summary}
-                    </p>
-                  )}
 
                   {/* Grouped Highlights (resume-style sub-headings) */}
                   {item.highlightGroups && item.highlightGroups.length > 0 ? (
