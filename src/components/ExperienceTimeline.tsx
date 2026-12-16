@@ -5,7 +5,7 @@ import { Building2, Calendar, GraduationCap, Award, ChevronDown, ChevronUp, Chec
 export const ExperienceTimeline: React.FC = () => {
   const [filterTerm, setFilterTerm] = useState('');
   const [expandedId, setExpandedId] = useState<string | null>('ab-inbev'); // Expanded by default
-  const yearsMetric = PERSONAL_INFO.metrics?.find((m) => m.label.toLowerCase().includes('year'))?.value || '12+';
+  const yearsMetric = PERSONAL_INFO.metrics?.find((m) => m.label.toLowerCase().includes('year'))?.value || '13+';
 
   const filteredHistory = WORK_HISTORY.filter(
     (item) =>

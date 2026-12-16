@@ -1,18 +1,37 @@
 {
   "name": "Ketan Yadav",
-  "title": "RGM | Commercial Analytics & Program Delivery Lead",
+  "title": "Revenue Growth Management | Pricing & Promotion Analytics | CPG Client Advisory",
   "pronouns": "He/Him/His",
   "email": "ketanyadav@gmail.com",
   "phone": "+91-9924470299",
   "linkedIn": "https://www.linkedin.com/in/ketanyadav84/",
   "dateOfBirth": "18th September 1984",
-  "languages": ["English", "Hindi", "Gujarati"],
-  "hobbies": ["Gardening", "Photography"],
-  "summary": "Analytics professional with 12+ years of experience in Revenue Growth Management (RGM), pricing, promotions, and commercial analytics across global FMCG and QSR organizations. Strong background in building analytical frameworks, generating actionable insights, and supporting commercial teams in pricing, pack architecture, promotion effectiveness, and mix decisions. Experienced in working closely with regional and market teams, translating complex analyses into practical recommendations, and supporting execution through structured tools, simulators, and performance tracking. Known for a hands-on approach, strong problem structuring, comfort with imperfect data, and the ability to balance analytical rigor with business practicality.",
+  "languages": [
+    "English",
+    "Hindi",
+    "Gujarati"
+  ],
+  "hobbies": [
+    "Gardening",
+    "Photography"
+  ],
+  "summary": "Revenue Growth Management leader with 13+ years across global CPG, FMCG and QSR businesses, leading end-to-end RGM programmes: from data assessment and elasticity modelling through scenario simulation and pricing, promotion and price-pack optimisation to short- and long-term commercial strategy. Turns data into clear insights for senior RGM leaders and manages the analytics projects behind them. Track record: a $12 million profit impact from pricing across AB-InBev’s Middle Americas markets; a price simulator taken from pilot to a cloud-based revenue management product; and granular digital promotion personalisation and experimentation for a global QSR leader.",
   "metrics": [
-    { "label": "Years Experience", "value": "12+" },
-    { "label": "Profit Impact", "value": "$12M" },
-    { "label": "Client NPS Score", "value": "90+" },
-    { "label": "Productivity Gain", "value": "26%" }
+    {
+      "label": "Years Experience",
+      "value": "13+"
+    },
+    {
+      "label": "Profit Impact",
+      "value": "$12M"
+    },
+    {
+      "label": "Productivity Gain",
+      "value": "26%"
+    },
+    {
+      "label": "Quality Improvement",
+      "value": "5%"
+    }
   ]
 }

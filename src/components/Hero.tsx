@@ -8,7 +8,7 @@ interface HeroProps {
 }
 
 export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) => {
-  const yearsMetric = PERSONAL_INFO.metrics?.find((m) => m.label.toLowerCase().includes('year'))?.value || '12+';
+  const yearsMetric = PERSONAL_INFO.metrics?.find((m) => m.label.toLowerCase().includes('year'))?.value || '13+';
 
   return (
     <section id="about" className="relative pt-28 pb-20 md:pt-36 md:pb-24 overflow-hidden">

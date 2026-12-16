@@ -1,24 +1,17 @@
 [
   {
     "id": "isb",
-    "degree": "Advanced Management Program in Business Analytics (AMPBA)",
+    "degree": "Advanced Management Program in Business Analytics",
     "institution": "Indian School of Business (ISB) - Hyderabad",
     "year": "May 2024",
     "details": "Specialized executive program in business analytics, machine learning, and commercial decision science."
   },
   {
     "id": "cfa",
-    "degree": "CFA (ICFAI) Certified",
+    "degree": "CFA (Financial Analysis & Consulting)",
     "institution": "ICFAI University",
     "year": "2010",
-    "details": "Financial valuation, portfolio analysis, and corporate finance consultancy."
-  },
-  {
-    "id": "mfa",
-    "degree": "Master of Financial Analysis",
-    "institution": "ICFAI University",
-    "year": "2010",
-    "details": "Advanced quantitative financial analysis, valuation models, and investment decision analysis."
+    "details": "Financial analysis, valuation and corporate finance consulting."
   },
   {
     "id": "graduate",

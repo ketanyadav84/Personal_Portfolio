@@ -2,41 +2,80 @@
   {
     "id": "rgm-simulator-cloud",
     "title": "Enterprise Cloud RGM Scenario Simulator",
-    "subtitle": "AB-InBev Multi-Market Deployment",
-    "description": "Designed and led the deployment of an advanced what-if simulation tool that allows commercial leaders to model price changes, rate & mix, pack architecture, and elasticities across international beverage markets.",
-    "impact": "Delivered $12M profit impact and scaled into a global cloud revenue management product.",
-    "tags": ["RGM Tool", "Price Elasticity", "Simulation", "Cloud SaaS", "Power BI"],
+    "subtitle": "AB-InBev Middle Americas (MAZ) Rollout",
+    "description": "Built an advanced RGM simulator that lets revenue managers evaluate price changes, price-pack architecture, rate and mix through scenario simulation, then rolled it out across AB-InBev’s Middle Americas Zone (MAZ) countries with market-team training.",
+    "impact": "Pricing recommendations delivered a $12M profit impact in 2023; the simulator was taken from pilot to a cloud-based revenue management product.",
+    "tags": [
+      "RGM Tool",
+      "Price Elasticity",
+      "Scenario Simulation",
+      "Cloud RM Product"
+    ],
     "metrics": [
-      { "label": "Profit Impact", "value": "$12M" },
-      { "label": "Scope", "value": "Global" },
-      { "label": "Adoption", "value": "Enterprise SaaS" }
+      {
+        "label": "Profit Impact",
+        "value": "$12M"
+      },
+      {
+        "label": "Scope",
+        "value": "MAZ Markets"
+      },
+      {
+        "label": "Outcome",
+        "value": "Cloud RM Product"
+      }
     ],
     "category": "RGM"
   },
   {
     "id": "nielsen-pricing-engine",
-    "title": "Predictive Pricing & Promotion Optimization Engine",
-    "subtitle": "NielsenIQ Global CPG Engagements",
-    "description": "Built ML-driven pricing models for Fortune 500 CPG giants (P&G, Coca-Cola, Unilever, J&J, Heineken) to evaluate trade spend ROI, cross-price elasticities, and attack/defend strategy.",
-    "impact": "Sustained 5-10% profit efficiencies and 90+ NPS across client engagements.",
-    "tags": ["CPG Analytics", "Trade Spend ROI", "Machine Learning", "Elasticity"],
+    "title": "Pricing & Promotion Advisory for Global CPG Leaders",
+    "subtitle": "NielsenIQ Client Engagements",
+    "description": "Used machine learning and statistical models to shape 1-year pricing strategies for global CPG leaders (P&G, Coca-Cola, Unilever, J&J, Heineken), using own- and cross-price elasticities to set attack-and-defend pricing and advising on promotion ROI.",
+    "impact": "Pricing simulations for target scenarios improved revenue and profit; simulation workshops built client capability.",
+    "tags": [
+      "CPG Analytics",
+      "Promotion ROI",
+      "Machine Learning",
+      "Elasticity"
+    ],
     "metrics": [
-      { "label": "Efficiency", "value": "5-10%" },
-      { "label": "Client NPS", "value": "90+" },
-      { "label": "Clients", "value": "P&G, Unilever+" }
+      {
+        "label": "Approach",
+        "value": "Discuss, Define, Deliver"
+      },
+      {
+        "label": "Horizon",
+        "value": "1YP Pricing"
+      },
+      {
+        "label": "Clients",
+        "value": "P&G, Unilever+"
+      }
     ],
     "category": "Analytics"
   },
   {
     "id": "personalized-promotions-tiger",
     "title": "Personalized Promotion Delivery Framework",
-    "subtitle": "Tiger Analytics Commercial Decision Support",
-    "description": "Bridged Data Science, Engineering, and App Dev teams to implement customer segmentation, price sensitivity algorithms, and personalized promotional offers in QSR and Retail.",
-    "impact": "Established unified governance and transformed commercial questions into deployable models.",
-    "tags": ["Personalization", "Program Delivery", "QSR & FMCG", "Governance"],
+    "subtitle": "Tiger Analytics, Global QSR Client",
+    "description": "Designs promotion personalisation at the most granular level for a global QSR leader’s digital channel, with segmentation, price-sensitivity and promotion-optimisation approaches, delivered by cross-functional Data Science, Engineering and App Dev teams.",
+    "impact": "Promotional experiments expand the promotion universe and identify high-ROI promotions for large-scale execution.",
+    "tags": [
+      "Personalisation",
+      "Experimentation",
+      "Programme Delivery",
+      "QSR"
+    ],
     "metrics": [
-      { "label": "Deployment", "value": "End-to-End" },
-      { "label": "Quality", "value": "High Governance" }
+      {
+        "label": "Granularity",
+        "value": "Most Granular"
+      },
+      {
+        "label": "Channel",
+        "value": "Digital"
+      }
     ],
     "category": "Product"
   },
@@ -44,12 +83,23 @@
     "id": "ppa-brand-laddering",
     "title": "Price Pack Architecture & Brand Laddering Strategy",
     "subtitle": "PepsiCo Revenue Management",
-    "description": "Developed comprehensive brand laddering frameworks and channel-specific price pack architectures to prevent cannibalization and capture unserved price points.",
-    "impact": "Enhanced brand equity, streamlined promotional guardrails, and boosted gross margin.",
-    "tags": ["PPA", "Brand Ladder", "Channel Mix", "FMCG"],
+    "description": "Built Price Pack Architecture (PPA) and brand ladder models, and refined brand positioning, pricing and product architecture through market research and analytics.",
+    "impact": "Streamlined decision-making and improved operational efficiency.",
+    "tags": [
+      "PPA",
+      "Brand Ladder",
+      "Channel Mix",
+      "FMCG"
+    ],
     "metrics": [
-      { "label": "Category Growth", "value": "Multi-Pack" },
-      { "label": "Efficiency", "value": "Optimized" }
+      {
+        "label": "Models",
+        "value": "PPA & Brand Ladder"
+      },
+      {
+        "label": "Efficiency",
+        "value": "Improved"
+      }
     ],
     "category": "Strategy"
   }

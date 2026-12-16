@@ -4,19 +4,19 @@ import { PERSONAL_INFO } from '../data/resumeData';
 export const SEOHead: React.FC = () => {
   useEffect(() => {
     // Dynamic Page Title
-    document.title = `${PERSONAL_INFO.name} — RGM & Commercial Analytics Leader`;
+    document.title = `${PERSONAL_INFO.name} — Revenue Growth Management Leader`;
 
     // Standard Meta Tags
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
       metaDescription.setAttribute(
         'content',
-        'Personal portfolio, work experience, RGM simulator tool, blog articles, and downloadable resume for Ketan Yadav, Commercial Analytics & Program Delivery Lead.'
+        'Personal portfolio, work experience, RGM simulator tool, blog articles, and downloadable resume for Ketan Yadav, Revenue Growth Management leader in pricing & promotion analytics.'
       );
     } else {
       const meta = document.createElement('meta');
       meta.name = 'description';
-      meta.content = 'Personal portfolio, work experience, RGM simulator tool, blog articles, and downloadable resume for Ketan Yadav, Commercial Analytics & Program Delivery Lead.';
+      meta.content = 'Personal portfolio, work experience, RGM simulator tool, blog articles, and downloadable resume for Ketan Yadav, Revenue Growth Management leader in pricing & promotion analytics.';
       document.head.appendChild(meta);
     }
 
