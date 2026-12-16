@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { PERSONAL_INFO } from '../data/resumeData';
 import { ContactFormData, ContactResponse } from '../types';
 import { Mail, Phone, Linkedin, Send, CheckCircle2, AlertCircle, Loader2, Clock, MessageCircle } from 'lucide-react';
@@ -41,10 +41,25 @@ const COUNTRY_CODES = [
   { code: '+57', country: 'Colombia', flag: '🇨🇴' },
 ];
 
-// Set to true when email backend / API configuration details are ready
-const SHOW_EMAIL_FORM = false;
-
 export const ContactSection: React.FC = () => {
+  // The form only appears once the email backend is configured on Cloudflare
+  // (RESEND_API_KEY secret set). Until then visitors see the direct contact cards.
+  const [SHOW_EMAIL_FORM, setShowEmailForm] = useState(false);
+  const [honeypot, setHoneypot] = useState('');
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch('/api/contact', { method: 'GET' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (!cancelled && data && data.enabled === true) setShowEmailForm(true);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
   const [formData, setFormData] = useState<ContactFormData>({
     name: '',
     email: '',
@@ -66,35 +81,37 @@ export const ContactSection: React.FC = () => {
     });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
     setResponse(null);
 
     const fullPhone = phoneNumber.trim() ? `${countryCode} ${phoneNumber.trim()}` : '';
 
-    // Simulate instant client-side confirmation without requiring backend email setup
-    setTimeout(() => {
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...formData, phone: fullPhone, website: honeypot }),
+      });
+      const data = (await res.json().catch(() => ({}))) as { success?: boolean; error?: string };
+      if (!res.ok || !data.success) {
+        throw new Error(data.error || 'The message could not be sent.');
+      }
       setResponse({
         success: true,
-        message: 'Thank you! Your message has been recorded. Ketan Yadav will review your inquiry and respond shortly.',
-        details: {
-          recipient: PERSONAL_INFO.email,
-          timestamp: new Date().toISOString(),
-          status: 'Recorded locally',
-        },
+        message: 'Thank you! Your message has been sent. Ketan will get back to you shortly.',
       });
-      setFormData({
-        name: '',
-        email: '',
-        phone: fullPhone,
-        subject: '',
-        reason: 'Consulting',
-        message: '',
-      });
+      setFormData({ name: '', email: '', phone: '', subject: '', reason: 'Consulting', message: '' });
       setPhoneNumber('');
+    } catch (err) {
+      setResponse({
+        success: false,
+        error: `${err instanceof Error ? err.message : 'The message could not be sent.'} Please email ${PERSONAL_INFO.email} directly.`,
+      });
+    } finally {
       setLoading(false);
-    }, 600);
+    }
   };
 
   return (
@@ -342,6 +359,17 @@ export const ContactSection: React.FC = () => {
 
               {/* Main Form */}
               <form onSubmit={handleSubmit} className="space-y-4">
+                {/* Spam trap: hidden from people, bots tend to fill it in */}
+                <input
+                  type="text"
+                  name="website"
+                  value={honeypot}
+                  onChange={(e) => setHoneypot(e.target.value)}
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  className="hidden"
+                />
                 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {/* Name */}

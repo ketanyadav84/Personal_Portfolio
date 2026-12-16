@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Sun, Moon, FileText, Menu, X } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/resumeData';
+import { tabLink } from './navLink';
 
 interface HeaderProps {
   darkMode: boolean;
@@ -55,8 +56,8 @@ export const Header: React.FC<HeaderProps> = ({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Logo / Brand */}
-          <button
-            onClick={() => handleTabClick('about')}
+          <a
+            {...tabLink('about', handleTabClick)}
             className="flex items-center gap-3 group text-left focus:outline-none"
             id="brand-logo-btn"
           >
@@ -81,7 +82,7 @@ export const Header: React.FC<HeaderProps> = ({
                 RGM & Commercial Analytics
               </span>
             </div>
-          </button>
+          </a>
 
           {/* Desktop Tab Navigation Bar */}
           <nav
@@ -94,9 +95,9 @@ export const Header: React.FC<HeaderProps> = ({
             {navLinks.map((link) => {
               const isActive = activeTab === link.id;
               return (
-                <button
+                <a
                   key={link.id}
-                  onClick={() => handleTabClick(link.id)}
+                  {...tabLink(link.id, handleTabClick)}
                   id={`nav-tab-${link.id}`}
                   className={`px-3.5 py-1.5 text-xs font-bold rounded-full transition-all duration-200 ${
                     isActive
@@ -109,7 +110,7 @@ export const Header: React.FC<HeaderProps> = ({
                   }`}
                 >
                   {link.name}
-                </button>
+                </a>
               );
             })}
           </nav>
@@ -194,9 +195,9 @@ export const Header: React.FC<HeaderProps> = ({
             {navLinks.map((link) => {
               const isActive = activeTab === link.id;
               return (
-                <button
+                <a
                   key={link.id}
-                  onClick={() => handleTabClick(link.id)}
+                  {...tabLink(link.id, handleTabClick)}
                   className={`px-4 py-2.5 rounded-lg text-sm font-bold text-left transition-colors ${
                     isActive
                       ? darkMode
@@ -208,7 +209,7 @@ export const Header: React.FC<HeaderProps> = ({
                   }`}
                 >
                   {link.name}
-                </button>
+                </a>
               );
             })}
           </div>
