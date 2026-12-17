@@ -132,10 +132,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
                   <img
                     src={PERSONAL_INFO.photo}
                     alt={`${PERSONAL_INFO.name}, Revenue Growth Management and pricing analytics consultant`}
-                    width={720}
-                    height={900}
+                    width={800}
+                    height={800}
                     fetchPriority="high"
-                    className="w-full aspect-square object-cover object-[50%_20%]"
+                    className="w-full aspect-square object-cover"
                   />
                 </picture>
                 <div className="px-5 py-4 border-t border-slate-200 dark:border-slate-800">
