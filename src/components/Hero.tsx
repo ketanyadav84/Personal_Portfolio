@@ -138,17 +138,18 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
                     className="w-full aspect-[4/5] object-cover"
                   />
                 </picture>
-                <div className="grid grid-cols-3 divide-x divide-slate-200 dark:divide-slate-800 border-t border-slate-200 dark:border-slate-800">
-                  {(PERSONAL_INFO.metrics || []).slice(0, 3).map((m) => (
-                    <div key={m.label} className="px-2 py-4 text-center">
-                      <div className="text-xl xl:text-2xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-400 dark:to-indigo-400">
-                        {m.value}
+                <div className="p-5 border-t border-slate-200 dark:border-slate-800">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400 mb-3">
+                    What I bring
+                  </div>
+                  <div className="grid grid-cols-2 gap-x-4 gap-y-4">
+                    {(PERSONAL_INFO.whatIBring || []).map((item) => (
+                      <div key={item.title} className="border-t-2 border-amber-400/80 pt-2">
+                        <div className="text-sm font-bold text-slate-900 dark:text-white leading-snug">{item.title}</div>
+                        <div className="mt-0.5 text-xs text-slate-600 dark:text-slate-400 leading-snug">{item.text}</div>
                       </div>
-                      <div className="mt-0.5 text-[11px] font-medium uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                        {m.label}
-                      </div>
-                    </div>
-                  ))}
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
