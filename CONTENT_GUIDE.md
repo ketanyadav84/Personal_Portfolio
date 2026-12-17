@@ -149,4 +149,6 @@ Each article supports standard **Markdown formatting** (headings `#`, bold `**te
   - `public/ketan-yadav-rgm-profile.pdf` (View RGM Profile button on Home, link on Contact)
 - To update either one, export the new version to PDF and replace the file with the same name. No code changes needed.
 - The paths are set in `src/content/profile.json` (`resumePdf`, `profileDeckPdf`).
+- Clicking these buttons opens an on-site viewer (`src/components/DocViewer.tsx`) that shows page images from `public/docs/resume/` and `public/docs/rgm-profile/` (`page-1.webp`, `page-2.webp`, ...). The file downloads only when the visitor clicks the floating **Download PDF** button.
+- When you replace a PDF, also regenerate its page images (one WebP per page, about 1600px wide) and update the page count in `DocViewer.tsx` if it changed.
 - The About page photo is `public/ketan-yadav-headshot.jpg` (plus a `.webp` copy with the same name), set by `photo` in `src/content/profile.json`. The "What I bring" points under it (from slide 2 of the RGM Profile deck) are `whatIBring` in that file.

@@ -7,7 +7,7 @@ import { RGMCalculatorWidget } from './components/RGMCalculatorWidget';
 import { PortfolioSection } from './components/PortfolioSection';
 import { BlogSection } from './components/BlogSection';
 import { ContactSection } from './components/ContactSection';
-import { PERSONAL_INFO } from './data/resumeData';
+import { DocViewer, openDoc } from './components/DocViewer';
 import { Footer } from './components/Footer';
 import { SEOHead } from './components/SEOHead';
 import { ErrorBoundary } from './components/ErrorBoundary';
@@ -51,7 +51,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
     }
     setRoute(next);
   };
-  const openResume = () => window.open(PERSONAL_INFO.resumePdf, '_blank', 'noopener');
+  const openResume = () => openDoc('resume');
 
   useEffect(() => {
     try {
@@ -192,6 +192,8 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
             </div>
           </div>
         </main>
+
+        <DocViewer />
 
         <Footer
           onOpenResumeModal={openResume}

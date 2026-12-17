@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { PERSONAL_INFO } from '../data/resumeData';
+import { viewDoc } from './DocViewer';
 import { ContactFormData, ContactResponse } from '../types';
 import { Mail, Phone, Linkedin, Send, CheckCircle2, AlertCircle, Loader2, Clock, MessageCircle, Presentation } from 'lucide-react';
 
@@ -133,6 +134,7 @@ export const ContactSection: React.FC = () => {
             Briefing your team?{' '}
             <a
               href={PERSONAL_INFO.profileDeckPdf}
+              onClick={viewDoc('deck')}
               target="_blank"
               rel="noopener"
               id="contact-rgm-profile-link"
