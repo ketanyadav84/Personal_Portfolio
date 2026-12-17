@@ -79,16 +79,16 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
           </div>
 
           {/* Action Buttons */}
-          <div className="pt-2 flex flex-wrap items-center gap-4">
+          <div className="pt-2 flex flex-wrap items-center gap-3">
             <a
               href={PERSONAL_INFO.resumePdf}
               target="_blank"
               rel="noopener"
               id="hero-download-resume-btn"
-              className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl font-semibold text-sm bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/25 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
+              className="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl font-semibold text-sm bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/25 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
             >
               <Download className="w-4 h-4" />
-              <span>Download Resume (PDF)</span>
+              <span>Download Resume</span>
             </a>
 
             <a
@@ -96,16 +96,16 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
               target="_blank"
               rel="noopener"
               id="hero-rgm-profile-btn"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 px-4 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 transition-all cursor-pointer"
             >
               <Presentation className="w-4 h-4 text-blue-600 dark:text-blue-400" />
-              <span>View RGM Profile (PDF)</span>
+              <span>View RGM Profile</span>
             </a>
 
             <button
               onClick={() => onNavigateTab ? onNavigateTab('simulator') : null}
               id="hero-try-simulator-btn"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 px-4 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 transition-all cursor-pointer"
             >
               <Calculator className="w-4 h-4 text-blue-600 dark:text-blue-400" />
               <span>Try RGM Simulator</span>
@@ -114,7 +114,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
             <button
               onClick={() => onNavigateTab ? onNavigateTab('contact') : null}
               id="hero-contact-btn"
-              className="inline-flex items-center gap-1.5 px-5 py-3 rounded-xl font-semibold text-sm text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-2 py-3 rounded-xl font-semibold text-sm text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors cursor-pointer"
             >
               <span>Get In Touch</span>
               <ArrowRight className="w-4 h-4" />
@@ -135,14 +135,14 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
                     width={720}
                     height={900}
                     fetchPriority="high"
-                    className="w-full aspect-[4/5] object-cover"
+                    className="w-full aspect-square object-cover object-[50%_20%]"
                   />
                 </picture>
-                <div className="p-5 border-t border-slate-200 dark:border-slate-800">
+                <div className="px-5 py-4 border-t border-slate-200 dark:border-slate-800">
                   <div className="text-[11px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400 mb-3">
                     What I bring
                   </div>
-                  <div className="grid grid-cols-2 gap-x-4 gap-y-4">
+                  <div className="grid grid-cols-2 gap-x-4 gap-y-3">
                     {(PERSONAL_INFO.whatIBring || []).map((item) => (
                       <div key={item.title} className="border-t-2 border-amber-400/80 pt-2">
                         <div className="text-sm font-bold text-slate-900 dark:text-white leading-snug">{item.title}</div>
