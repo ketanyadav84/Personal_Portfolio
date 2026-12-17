@@ -7,7 +7,7 @@ import { RGMCalculatorWidget } from './components/RGMCalculatorWidget';
 import { PortfolioSection } from './components/PortfolioSection';
 import { BlogSection } from './components/BlogSection';
 import { ContactSection } from './components/ContactSection';
-import { ResumeModal } from './components/ResumeModal';
+import { DocViewer, openDoc } from './components/DocViewer';
 import { Footer } from './components/Footer';
 import { SEOHead } from './components/SEOHead';
 import { ErrorBoundary } from './components/ErrorBoundary';
@@ -51,7 +51,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
     }
     setRoute(next);
   };
-  const [resumeModalOpen, setResumeModalOpen] = useState(false);
+  const openResume = () => openDoc('resume');
 
   useEffect(() => {
     try {
@@ -90,7 +90,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
   const renderActivePage = () => {
     switch (activeTab) {
       case 'about':
-        return <Hero onOpenResumeModal={() => setResumeModalOpen(true)} onNavigateTab={handleTabChange} />;
+        return <Hero onOpenResumeModal={openResume} onNavigateTab={handleTabChange} />;
       case 'capabilities':
         return (
           <div className="pt-24 min-h-[70vh]">
@@ -137,7 +137,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
           </div>
         );
       default:
-        return <Hero onOpenResumeModal={() => setResumeModalOpen(true)} onNavigateTab={handleTabChange} />;
+        return <Hero onOpenResumeModal={openResume} onNavigateTab={handleTabChange} />;
     }
   };
 
@@ -148,7 +148,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
         <Header
           darkMode={darkMode}
           setDarkMode={setDarkMode}
-          onOpenResumeModal={() => setResumeModalOpen(true)}
+          onOpenResumeModal={openResume}
           activeTab={activeTab}
           setActiveTab={handleTabChange}
         />
@@ -193,15 +193,12 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
           </div>
         </main>
 
+        <DocViewer />
+
         <Footer
-          onOpenResumeModal={() => setResumeModalOpen(true)}
+          onOpenResumeModal={openResume}
           activeTab={activeTab}
           setActiveTab={handleTabChange}
-        />
-
-        <ResumeModal
-          isOpen={resumeModalOpen}
-          onClose={() => setResumeModalOpen(false)}
         />
       </div>
     </ErrorBoundary>

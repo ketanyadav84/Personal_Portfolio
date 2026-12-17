@@ -1,6 +1,7 @@
 import React from 'react';
 import { PERSONAL_INFO, CAREER_JOURNEY } from '../data/resumeData';
-import { ArrowRight, Download, Mail, Linkedin, Award, TrendingUp, Calculator, Briefcase, ChevronRight, Sparkles, Calendar } from 'lucide-react';
+import { viewDoc } from './DocViewer';
+import { ArrowRight, Download, Mail, Linkedin, Award, TrendingUp, Calculator, Briefcase, ChevronRight, Sparkles, Calendar, Presentation } from 'lucide-react';
 
 interface HeroProps {
   onOpenResumeModal: () => void;
@@ -79,14 +80,27 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
 
           {/* Action Buttons */}
           <div className="pt-2 flex flex-wrap items-center gap-4">
-            <button
-              onClick={onOpenResumeModal}
+            <a
+              href={PERSONAL_INFO.resumePdf} onClick={viewDoc('resume')}
+              target="_blank"
+              rel="noopener"
               id="hero-download-resume-btn"
               className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl font-semibold text-sm bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/25 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
             >
               <Download className="w-4 h-4" />
               <span>Download Resume (PDF)</span>
-            </button>
+            </a>
+
+            <a
+              href={PERSONAL_INFO.profileDeckPdf} onClick={viewDoc('deck')}
+              target="_blank"
+              rel="noopener"
+              id="hero-rgm-profile-btn"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 transition-all cursor-pointer"
+            >
+              <Presentation className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+              <span>View RGM Profile (PDF)</span>
+            </a>
 
             <button
               onClick={() => onNavigateTab ? onNavigateTab('simulator') : null}
