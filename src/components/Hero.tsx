@@ -18,7 +18,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-16">
         
-        {/* Profile Summary Header */}
+        {/* Profile Summary Header + Photo Card */}
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,1fr)_380px] gap-10 xl:gap-14 items-center">
         <div className="max-w-4xl space-y-6 text-left">
           {/* Main Heading */}
           <div className="space-y-2">
@@ -119,6 +120,39 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>
+        </div>
+
+          {/* Photo + Key Impact Card */}
+          <aside id="hero-photo-card" aria-label={`${PERSONAL_INFO.name} at a glance`} className="w-full max-w-sm mx-auto lg:max-w-none">
+            <div className="relative">
+              <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-blue-500/25 to-indigo-500/25 dark:from-blue-500/20 dark:to-indigo-600/20 blur-2xl pointer-events-none" />
+              <div className="relative rounded-3xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-xl">
+                <picture>
+                  <source srcSet={PERSONAL_INFO.photo.replace(/\.jpg$/, '.webp')} type="image/webp" />
+                  <img
+                    src={PERSONAL_INFO.photo}
+                    alt={`${PERSONAL_INFO.name}, Revenue Growth Management and pricing analytics consultant`}
+                    width={720}
+                    height={900}
+                    fetchPriority="high"
+                    className="w-full aspect-[4/5] object-cover"
+                  />
+                </picture>
+                <div className="grid grid-cols-3 divide-x divide-slate-200 dark:divide-slate-800 border-t border-slate-200 dark:border-slate-800">
+                  {(PERSONAL_INFO.metrics || []).slice(0, 3).map((m) => (
+                    <div key={m.label} className="px-2 py-4 text-center">
+                      <div className="text-xl xl:text-2xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-400 dark:to-indigo-400">
+                        {m.value}
+                      </div>
+                      <div className="mt-0.5 text-[11px] font-medium uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                        {m.label}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </aside>
         </div>
 
         {/* Overall Career Timeline & Journey Section */}
