@@ -7,6 +7,13 @@
   "linkedIn": "https://www.linkedin.com/in/ketanyadav84/",
   "resumePdf": "/ketan-yadav-resume.pdf",
   "profileDeckPdf": "/ketan-yadav-rgm-profile.pdf",
+  "photo": "/ketan-yadav-headshot.jpg",
+  "whatIBring": [
+    { "title": "13+ years", "text": "in RGM and commercial analytics" },
+    { "title": "RGM strategy implementation", "text": "implements RGM strategy in market and measures its profit impact" },
+    { "title": "Pilot → product", "text": "RGM simulator scaled into a cloud-based revenue management product" },
+    { "title": "CPG · QSR", "text": "sectors served, from global brands to market teams" }
+  ],
   "dateOfBirth": "18th September 1984",
   "languages": [
     "English",

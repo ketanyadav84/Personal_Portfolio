@@ -19,7 +19,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-16">
         
-        {/* Profile Summary Header */}
+        {/* Profile Summary Header + Photo Card */}
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,1fr)_380px] gap-10 xl:gap-14 items-center">
         <div className="max-w-4xl space-y-6 text-left">
           {/* Main Heading */}
           <div className="space-y-2">
@@ -79,16 +80,16 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
           </div>
 
           {/* Action Buttons */}
-          <div className="pt-2 flex flex-wrap items-center gap-4">
+          <div className="pt-2 flex flex-wrap items-center gap-3">
             <a
               href={PERSONAL_INFO.resumePdf} onClick={viewDoc('resume')}
               target="_blank"
               rel="noopener"
               id="hero-download-resume-btn"
-              className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl font-semibold text-sm bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/25 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
+              className="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl font-semibold text-sm bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/25 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
             >
               <Download className="w-4 h-4" />
-              <span>Download Resume (PDF)</span>
+              <span>Download Resume</span>
             </a>
 
             <a
@@ -96,16 +97,16 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
               target="_blank"
               rel="noopener"
               id="hero-rgm-profile-btn"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 px-4 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 transition-all cursor-pointer"
             >
               <Presentation className="w-4 h-4 text-blue-600 dark:text-blue-400" />
-              <span>View RGM Profile (PDF)</span>
+              <span>View RGM Profile</span>
             </a>
 
             <button
               onClick={() => onNavigateTab ? onNavigateTab('simulator') : null}
               id="hero-try-simulator-btn"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 px-4 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 transition-all cursor-pointer"
             >
               <Calculator className="w-4 h-4 text-blue-600 dark:text-blue-400" />
               <span>Try RGM Simulator</span>
@@ -114,12 +115,46 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
             <button
               onClick={() => onNavigateTab ? onNavigateTab('contact') : null}
               id="hero-contact-btn"
-              className="inline-flex items-center gap-1.5 px-5 py-3 rounded-xl font-semibold text-sm text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-2 py-3 rounded-xl font-semibold text-sm text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors cursor-pointer"
             >
               <span>Get In Touch</span>
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>
+        </div>
+
+          {/* Photo + Key Impact Card */}
+          <aside id="hero-photo-card" aria-label={`${PERSONAL_INFO.name} at a glance`} className="w-full max-w-sm mx-auto lg:max-w-none">
+            <div className="relative">
+              <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-blue-500/25 to-indigo-500/25 dark:from-blue-500/20 dark:to-indigo-600/20 blur-2xl pointer-events-none" />
+              <div className="relative rounded-3xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-xl">
+                <picture>
+                  <source srcSet={PERSONAL_INFO.photo.replace(/\.jpg$/, '.webp')} type="image/webp" />
+                  <img
+                    src={PERSONAL_INFO.photo}
+                    alt={`${PERSONAL_INFO.name}, Revenue Growth Management and pricing analytics consultant`}
+                    width={800}
+                    height={800}
+                    fetchPriority="high"
+                    className="w-full aspect-square object-cover"
+                  />
+                </picture>
+                <div className="px-5 py-4 border-t border-slate-200 dark:border-slate-800">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400 mb-3">
+                    What I bring
+                  </div>
+                  <div className="grid grid-cols-2 gap-x-4 gap-y-3">
+                    {(PERSONAL_INFO.whatIBring || []).map((item) => (
+                      <div key={item.title} className="border-t-2 border-amber-400/80 pt-2">
+                        <div className="text-sm font-bold text-slate-900 dark:text-white leading-snug">{item.title}</div>
+                        <div className="mt-0.5 text-xs text-slate-600 dark:text-slate-400 leading-snug">{item.text}</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
         </div>
 
         {/* Overall Career Timeline & Journey Section */}
