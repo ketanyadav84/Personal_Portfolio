@@ -141,3 +141,11 @@ Each article supports standard **Markdown formatting** (headings `#`, bold `**te
 1. **Quotes**: Always wrap keys and text values in double quotes (`"key": "value"`).
 2. **Commas**: Ensure commas separate items in arrays `["a", "b", "c"]` and object properties, but do not leave a trailing comma after the last item.
 3. **Instant Live Preview**: Whenever you save any JSON file in `/src/content/`, the app automatically reloads and renders the new content instantly.
+
+## Downloadable PDFs (resume and RGM profile deck)
+
+- The resume and the RGM profile deck are static files in `public/`:
+  - `public/ketan-yadav-resume.pdf` (Download Resume buttons in header, hero, mobile menu, footer)
+  - `public/ketan-yadav-rgm-profile.pdf` (View RGM Profile button on Home, link on Contact)
+- To update either one, export the new version to PDF and replace the file with the same name. No code changes needed.
+- The paths are set in `src/content/profile.json` (`resumePdf`, `profileDeckPdf`).

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { PERSONAL_INFO } from '../data/resumeData';
 import { ContactFormData, ContactResponse } from '../types';
-import { Mail, Phone, Linkedin, Send, CheckCircle2, AlertCircle, Loader2, Clock, MessageCircle } from 'lucide-react';
+import { Mail, Phone, Linkedin, Send, CheckCircle2, AlertCircle, Loader2, Clock, MessageCircle, Presentation } from 'lucide-react';
 
 const COUNTRY_CODES = [
   { code: '+91', country: 'India', flag: '🇮🇳' },
@@ -128,6 +128,19 @@ export const ContactSection: React.FC = () => {
             {SHOW_EMAIL_FORM
               ? "Interested in Revenue Growth Management consulting, advisory, commercial analytics leadership, or keynote workshops? Send a direct message below."
               : "Interested in Revenue Growth Management consulting, advisory, commercial analytics leadership, or collaborations? Reach out directly via email, phone, or LinkedIn."}
+          </p>
+          <p className="text-sm text-slate-600 dark:text-slate-400">
+            Briefing your team?{' '}
+            <a
+              href={PERSONAL_INFO.profileDeckPdf}
+              target="_blank"
+              rel="noopener"
+              id="contact-rgm-profile-link"
+              className="inline-flex items-center gap-1 font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              <Presentation className="w-4 h-4" />
+              Share my 7-slide RGM profile (PDF)
+            </a>
           </p>
         </div>
 
