@@ -1,5 +1,6 @@
 import React from 'react';
 import { PERSONAL_INFO, CAREER_JOURNEY } from '../data/resumeData';
+import { viewDoc } from './DocViewer';
 import { ArrowRight, Download, Mail, Linkedin, Award, TrendingUp, Calculator, Briefcase, ChevronRight, Sparkles, Calendar, Presentation } from 'lucide-react';
 
 interface HeroProps {
@@ -80,7 +81,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
           {/* Action Buttons */}
           <div className="pt-2 flex flex-wrap items-center gap-4">
             <a
-              href={PERSONAL_INFO.resumePdf}
+              href={PERSONAL_INFO.resumePdf} onClick={viewDoc('resume')}
               target="_blank"
               rel="noopener"
               id="hero-download-resume-btn"
@@ -91,7 +92,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal, onNavigateTab }) 
             </a>
 
             <a
-              href={PERSONAL_INFO.profileDeckPdf}
+              href={PERSONAL_INFO.profileDeckPdf} onClick={viewDoc('deck')}
               target="_blank"
               rel="noopener"
               id="hero-rgm-profile-btn"
