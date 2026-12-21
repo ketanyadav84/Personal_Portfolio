@@ -6,6 +6,7 @@ import { ExperienceTimeline } from './components/ExperienceTimeline';
 import { RGMCalculatorWidget } from './components/RGMCalculatorWidget';
 import { PortfolioSection } from './components/PortfolioSection';
 import { BlogSection } from './components/BlogSection';
+import { AiHobbySection } from './components/AiHobbySection';
 import { ContactSection } from './components/ContactSection';
 import { DocViewer, openDoc } from './components/DocViewer';
 import { Footer } from './components/Footer';
@@ -74,6 +75,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
     { id: 'experience', label: 'Experience' },
     { id: 'tools', label: 'Free Tools' },
     { id: 'blog', label: 'Blog Insights' },
+    { id: 'ai-hobby', label: 'AI Hobby' },
     { id: 'contact', label: 'Contact' },
   ];
 
@@ -129,6 +131,13 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
               onOpenPost={(slug) => navigate({ tab: 'blog', postSlug: slug })}
             />
           </div>
+        );
+      case 'ai-hobby':
+        return (
+          <AiHobbySection
+            activeSlug={route.projectSlug ?? null}
+            onOpenProject={(slug) => navigate({ tab: 'ai-hobby', postSlug: null, projectSlug: slug })}
+          />
         );
       case 'contact':
         return (

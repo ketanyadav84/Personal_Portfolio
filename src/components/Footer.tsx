@@ -53,6 +53,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenResumeModal, setActiveTab 
               <a {...tabLink('tool-promo', handleNav)} className="text-left hover:text-blue-400 transition-colors">Promotion ROI Calculator</a>
               <a {...tabLink('simulator', handleNav)} className="text-left hover:text-blue-400 transition-colors">RGM Pricing Simulator</a>
               <a {...tabLink('blog', handleNav)} className="text-left hover:text-blue-400 transition-colors">Blog Insights</a>
+              <a {...tabLink('ai-hobby', handleNav)} className="text-left hover:text-blue-400 transition-colors">AI Hobby</a>
               <a {...tabLink('contact', handleNav)} className="text-left hover:text-blue-400 transition-colors">Contact</a>
               <button onClick={onOpenResumeModal} className="text-left text-blue-400 hover:underline">
                 Resume PDF

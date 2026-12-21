@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "your-voice-by-ai",
+    "tabLabel": "Your Voice by AI",
+    "title": "Your Voice by AI",
+    "summary": "Turn a written script into narration in your own voice, with emotion, in 11 Indian languages and English.",
+    "highlights": [
+      "Record or upload a 5 to 12 second clip of your voice. Add up to three more clips for other moods, such as excited or calm.",
+      "Write your script and put a tag like [excited] or [calm] where the mood should change.",
+      "Generate the narration, listen to it and download it as a WAV file.",
+      "Only use your own voice, or one you have explicit permission to clone."
+    ],
+    "builtWith": [
+      "IndicF5 speech model from AI4Bharat",
+      "Gradio",
+      "Hugging Face Spaces"
+    ],
+    "appUrl": "https://research-ketan-yourvoice-by-ai.hf.space/"
+  }
+]

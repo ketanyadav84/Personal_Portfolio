@@ -37,6 +37,7 @@ export const Header: React.FC<HeaderProps> = ({
     { name: 'Experience', id: 'experience' },
     { name: 'Free Tools', id: 'tools' },
     { name: 'Blog Insights', id: 'blog' },
+    { name: 'AI Hobby', id: 'ai-hobby' },
     { name: 'Contact', id: 'contact' },
   ];
 
@@ -87,7 +88,7 @@ export const Header: React.FC<HeaderProps> = ({
 
           {/* Desktop Tab Navigation Bar */}
           <nav
-            className={`hidden md:flex items-center gap-1 p-1.5 rounded-full border shadow-inner ${
+            className={`hidden lg:flex items-center gap-1 p-1.5 rounded-full border shadow-inner ${
               darkMode
                 ? 'bg-slate-900 border-slate-800'
                 : 'bg-slate-100 border-slate-300'
@@ -117,7 +118,7 @@ export const Header: React.FC<HeaderProps> = ({
           </nav>
 
           {/* Desktop Right Actions */}
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden lg:flex items-center gap-3">
             {/* Dark/Light Mode Toggle */}
             <button
               onClick={() => setDarkMode(!darkMode)}
@@ -149,7 +150,7 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
 
           {/* Mobile menu button */}
-          <div className="flex md:hidden items-center gap-2">
+          <div className="flex lg:hidden items-center gap-2">
             <button
               onClick={() => setDarkMode(!darkMode)}
               className={`p-2 rounded-lg border ${
@@ -186,7 +187,7 @@ export const Header: React.FC<HeaderProps> = ({
       {/* Mobile Drawer Navigation */}
       {mobileMenuOpen && (
         <div
-          className={`md:hidden px-4 pt-3 pb-6 space-y-3 border-b shadow-2xl animate-fadeIn ${
+          className={`lg:hidden px-4 pt-3 pb-6 space-y-3 border-b shadow-2xl animate-fadeIn ${
             darkMode
               ? 'bg-slate-900 border-slate-800 text-white'
               : 'bg-white border-slate-200 text-slate-900'

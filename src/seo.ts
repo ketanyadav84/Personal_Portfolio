@@ -2,6 +2,7 @@
 // Used by the app (client-side navigation + head updates) and by
 // scripts/prerender.mjs (static HTML for search engines and link previews).
 import { BLOG_POSTS } from './data/blogData';
+import { AI_PROJECTS } from './data/aiProjectsData';
 import { PERSONAL_INFO } from './data/resumeData';
 
 export const SITE_URL = 'https://www.ketan-yadav.com';
@@ -15,6 +16,7 @@ export type TabId =
   | 'simulator'
   | 'portfolio'
   | 'blog'
+  | 'ai-hobby'
   | 'contact'
   | 'tools'
   | 'tool-elasticity'
@@ -30,6 +32,7 @@ export const TAB_PATHS: Record<TabId, string> = {
   simulator: '/rgm-simulator',
   portfolio: '/portfolio',
   blog: '/blog',
+  'ai-hobby': '/ai-hobby',
   contact: '/contact',
   tools: '/tools',
   'tool-elasticity': '/tools/price-elasticity-calculator',
@@ -39,6 +42,8 @@ export const TAB_PATHS: Record<TabId, string> = {
 export interface Route {
   tab: TabId;
   postSlug: string | null;
+  /** Selected project tab on the AI Hobby page. */
+  projectSlug?: string;
 }
 
 export function pathForTab(tab: string): string {
@@ -49,17 +54,24 @@ export function pathForPost(slug: string): string {
   return `/blog/${slug}`;
 }
 
+export function pathForProject(slug: string): string {
+  return `/ai-hobby/${slug}`;
+}
+
 export function parsePath(pathname: string): Route {
   const clean = (pathname.replace(/\/+$/, '').replace(/\.html$/, '') || '/').toLowerCase();
   const postMatch = clean.match(/^\/blog\/([a-z0-9-]+)$/);
   if (postMatch && BLOG_POSTS.some((p) => p.slug === postMatch[1])) {
     return { tab: 'blog', postSlug: postMatch[1] };
   }
+  const project = AI_PROJECTS.find((p) => pathForProject(p.slug) === clean);
+  if (project) return { tab: 'ai-hobby', postSlug: null, projectSlug: project.slug };
   const tab = (Object.keys(TAB_PATHS) as TabId[]).find((t) => TAB_PATHS[t] === clean);
   return { tab: tab ?? 'about', postSlug: null };
 }
 
 export function pathForRoute(route: Route): string {
+  if (route.projectSlug) return pathForProject(route.projectSlug);
   return route.postSlug ? pathForPost(route.postSlug) : pathForTab(route.tab);
 }
 
@@ -157,6 +169,12 @@ const TAB_META: Record<TabId, { title: string; description: string; crumb: strin
       'Practical articles on Revenue Growth Management: price pack architecture, price elasticity, promotion ROI, trade spend and commercial analytics.',
     crumb: 'Blog',
   },
+  'ai-hobby': {
+    title: 'AI Hobby: AI Apps I Build for Fun | Ketan Yadav',
+    description:
+      'Personal AI projects by Ketan Yadav. Try working AI apps in your browser, each on its own tab.',
+    crumb: 'AI Hobby',
+  },
   tools: {
     title: 'Free Revenue Growth Management Calculators & Tools | Ketan Yadav',
     description:
@@ -229,6 +247,24 @@ export function metaForRoute(route: Route): PageMeta {
       ],
     };
   }
+  const project = AI_PROJECTS.find((p) => p.slug === route.projectSlug);
+  if (project) {
+    const path = pathForProject(project.slug);
+    return {
+      path,
+      title: `${project.title} | AI Hobby | Ketan Yadav`,
+      description: clip(project.summary),
+      type: 'website',
+      jsonLd: [
+        PERSON_SCHEMA,
+        breadcrumb([
+          { name: 'Home', path: '/' },
+          { name: 'AI Hobby', path: '/ai-hobby' },
+          { name: project.title, path },
+        ]),
+      ],
+    };
+  }
   const m = TAB_META[route.tab];
   const path = pathForTab(route.tab);
   const jsonLd: object[] = [PERSON_SCHEMA];
@@ -268,6 +304,7 @@ export function allRoutes(): Route[] {
   return [
     ...(Object.keys(TAB_PATHS) as TabId[]).map((tab) => ({ tab, postSlug: null })),
     ...BLOG_POSTS.map((p) => ({ tab: 'blog' as TabId, postSlug: p.slug })),
+    ...AI_PROJECTS.map((p) => ({ tab: 'ai-hobby' as TabId, postSlug: null, projectSlug: p.slug })),
   ];
 }
 

@@ -45,7 +45,7 @@ export const SEOHead: React.FC<{ route: Route }> = ({ route }) => {
       document.head.appendChild(script);
     }
     script.textContent = JSON.stringify(meta.jsonLd);
-  }, [route.tab, route.postSlug]);
+  }, [route.tab, route.postSlug, route.projectSlug]);
 
   return null;
 };
