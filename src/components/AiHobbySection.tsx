@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ExternalLink, Play } from 'lucide-react';
+import { ExternalLink, Info, Play } from 'lucide-react';
 import { AI_PROJECTS } from '../data/aiProjectsData';
 import { AiProject } from '../types';
 import { pathForProject } from '../seo';
@@ -75,6 +75,16 @@ const ProjectPanel: React.FC<{ project: AiProject }> = ({ project }) => {
           <span className="font-bold text-slate-900 dark:text-white">Built with:</span> {project.builtWith.join(', ')}
         </p>
       </div>
+
+      {project.notice && (
+        <p
+          role="note"
+          className="flex items-start gap-3 rounded-xl border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-950/40 px-4 py-3 text-sm font-semibold text-amber-900 dark:text-amber-200"
+        >
+          <Info className="w-5 h-5 shrink-0" />
+          <span>{project.notice}</span>
+        </p>
+      )}
 
       {launched ? (
         <iframe

@@ -99,6 +99,8 @@ export interface AiProject {
   summary: string;
   highlights: string[];
   builtWith: string[];
+  /** Optional usage notice, shown in a highlighted box above the app. */
+  notice?: string;
   /** Direct app address (for Hugging Face: https://<owner>-<space>.hf.space/). */
   appUrl: string;
 }

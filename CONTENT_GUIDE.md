@@ -156,6 +156,7 @@ Add an entry to the array and a new tab appears on the AI Hobby page, with its o
 
 - `appUrl` is the direct app address ending in `.hf.space`, not the `huggingface.co/spaces/...` page.
 - `highlights` can be an empty list `[]`.
+- `"notice": "..."` is optional. It shows a highlighted usage notice above the app, for example "For educational, non-commercial use only."
 - Don't change a `slug` after publishing, because it breaks shared links.
 
 ---

@@ -15,6 +15,7 @@
       "Gradio",
       "Hugging Face Spaces"
     ],
+    "notice": "For educational, non-commercial use only. This is a personal learning project that uses the IndicF5 speech model from AI4Bharat.",
     "appUrl": "https://research-ketan-yourvoice-by-ai.hf.space/"
   }
 ]
