@@ -90,3 +90,15 @@ export interface ContactResponse {
     status: string;
   };
 }
+
+export interface AiProject {
+  /** Web address of the project's tab: /ai-hobby/<slug>. */
+  slug: string;
+  tabLabel: string;
+  title: string;
+  summary: string;
+  highlights: string[];
+  builtWith: string[];
+  /** Direct app address (for Hugging Face: https://<owner>-<space>.hf.space/). */
+  appUrl: string;
+}

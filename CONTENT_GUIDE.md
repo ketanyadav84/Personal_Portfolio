@@ -16,6 +16,7 @@ All content across your portfolio is now organized into **dedicated, standalone 
 | **`/src/content/education.json`** | Academic degrees and executive qualifications (ISB AMPBA, CFA, Master of Financial Analysis, Bachelor's degree). |
 | **`/src/content/portfolio.json`** | Featured case studies, business impact summaries, key metrics, and categorization tags. |
 | **`/src/content/blogs.json`** | Complete thought-leadership articles, markdown content, formulas, tags, and reading times. |
+| **`/src/content/aiProjects.json`** | The AI Hobby page: one entry per project, each shown as its own tab. |
 
 ---
 
@@ -134,6 +135,28 @@ Each article supports standard **Markdown formatting** (headings `#`, bold `**te
 - The `summary` is used as the Google search snippet and the LinkedIn preview text. Keep it under ~155 characters.
 - The `date` must stay in the `Month DD, YYYY` format (it feeds the published date Google sees).
 - New articles are automatically added to `sitemap.xml` and pre-rendered on the next deploy. Page titles and descriptions for the main tabs live in `src/seo.ts`.
+
+---
+
+## 6. Adding an AI Hobby Project (`/src/content/aiProjects.json`)
+
+Add an entry to the array and a new tab appears on the AI Hobby page, with its own web address (`/ai-hobby/<slug>`):
+
+```json
+{
+  "slug": "my-new-app",
+  "tabLabel": "My New App",
+  "title": "My New App",
+  "summary": "One or two sentences on what the app does. Also used as the Google search snippet.",
+  "highlights": ["What a visitor can do with it"],
+  "builtWith": ["Gradio", "Hugging Face Spaces"],
+  "appUrl": "https://owner-space-name.hf.space/"
+}
+```
+
+- `appUrl` is the direct app address ending in `.hf.space`, not the `huggingface.co/spaces/...` page.
+- `highlights` can be an empty list `[]`.
+- Don't change a `slug` after publishing, because it breaks shared links.
 
 ---
 
